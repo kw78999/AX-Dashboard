@@ -131,6 +131,10 @@ python -m scripts.check_openai
 
 결제 또는 할당량 관련 `429` 응답이 표시되면 API 결제 상태, 크레딧 잔액, 프로젝트 한도를 확인합니다. [API 결제 설정](https://platform.openai.com/settings/organization/billing/overview) · [API 사용 한도 안내](https://developers.openai.com/api/docs/guides/rate-limits)
 
+### AI 영업 분석에서 웹 검색 사용
+
+Cloud Secrets에 `OPENAI_MODEL = "gpt-5.4-mini"`를 입력한 뒤, AI 영업 분석에서 **외부 웹 검색 포함**을 선택합니다. 앱은 Responses API의 `web_search`로 공개 자료를 조회하고, 판매 집계와 함께 해석한 결과에 출처 링크를 표시합니다. 앱이 검색 호출에 전달하는 입력은 질문 문구입니다. 판매 파일과 집계 결과는 별도의 분석 호출에서 사용합니다. 웹 검색 호출은 OpenAI 사용량에 반영됩니다. [OpenAI 웹 검색 가이드](https://developers.openai.com/api/docs/guides/tools-web-search)
+
 ## 테스트와 CI
 
 ```bash

@@ -131,6 +131,52 @@ def test_connection_check_stops_without_credentials(tmp_path, monkeypatch, capsy
     ask.assert_not_called()
 
 
+def test_opt_in_search_cites_public_sources_and_isolates_sales_context(demo, scope):
+    question = "2025년 미국 판매량과 유가를 비교해 줘."
+    client = Mock()
+    sentence = "WTI averaged $60.06 per barrel."
+    url = "https://www.eia.gov/dnav/pet/hist/rwtcm.htm"
+    annotation = SimpleNamespace(type="url_citation", start_index=0, end_index=len(sentence), url=url)
+    message = SimpleNamespace(
+        type="message",
+        content=[SimpleNamespace(type="output_text", text=sentence, annotations=[annotation])],
+    )
+    search = client.with_options.return_value.responses.create
+    search.return_value = SimpleNamespace(
+        output=[SimpleNamespace(type="web_search_call", status="completed"), message]
+    )
+    client.chat.completions.create.side_effect = [
+        reply(calls=[call("get_sales_summary", "{}")]),
+        reply("공개 유가 자료는 [1]을 참고하세요."),
+    ]
+
+    answer = ask(question, demo, scope, client, "gpt-5.4-mini", web_search=True, synthetic_data=True)
+    assert search.call_args.kwargs["model"] == "gpt-5.4-mini"
+    assert search.call_args.kwargs["input"] == question
+    assert search.call_args.kwargs["tool_choice"] == "required"
+    assert answer.web_research.sources == (url,)
+    assert f"[1](<{url}>)" in answer.text
+    assert len(answer.traces) == 1 and not answer.traces[0].error
+    messages = client.chat.completions.create.call_args.kwargs["messages"]
+    assert "dataset is synthetic" in messages[0]["content"]
+    assert sentence in messages[1]["content"]
+    assert "tool_call_id" in messages[-1]
+
+
+def test_unavailable_web_search_falls_back_to_internal_calculations(demo, scope):
+    client = Mock()
+    search = client.with_options.return_value.responses.create
+    search.return_value = SimpleNamespace(output=[])
+    client.chat.completions.create.side_effect = [
+        reply(calls=[call("get_sales_summary", "{}")]),
+        reply("내부 판매량 계산 결과입니다."),
+    ]
+    answer = ask("판매량과 유가", demo, scope, client, "gpt-5.4", web_search=True)
+    assert answer.mode == "OpenAI"
+    assert answer.web_research is None and answer.web_notice
+    assert answer.traces
+
+
 def test_connection_check_verifies_a_real_calculation_using_mocked_api(tmp_path, monkeypatch, capsys):
     secret_file = tmp_path / "secrets.toml"
     secret_file.write_text('OPENAI_API_KEY = "mock-secret"\n', encoding="utf-8")

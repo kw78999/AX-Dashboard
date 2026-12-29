@@ -10,6 +10,11 @@ def _show_answer(answer: Answer) -> None:
         st.warning(answer.text)
     else:
         st.markdown(answer.text)
+    if answer.web_notice:
+        st.info(answer.web_notice)
+    if answer.web_research:
+        with st.expander("외부 지표와 출처", expanded=True):
+            st.markdown(answer.web_research.link_references(answer.web_research.text))
     for index, trace in enumerate(answer.traces, 1):
         if trace.figure is not None:
             with st.container(border=True):
@@ -40,12 +45,25 @@ def render(data, scope, client, model, version: int) -> None:
             placeholder="인도의 윤활유 판매 성장률을 분석하고 그래프로 보여줘.",
             disabled=client is None,
         )
+        web_search = st.checkbox(
+            "외부 웹 검색 포함",
+            help="질문을 공개 자료 검색에 사용합니다. 검색 요청에는 판매 파일과 집계 결과가 포함되지 않습니다.",
+            disabled=client is None,
+        )
         submitted = st.form_submit_button("질문 분석", type="primary", disabled=client is None)
         if client is None:
             st.caption("자연어 분석을 사용하려면 AI 연결 설정이 필요합니다.")
     if submitted:
         with st.spinner("판매 데이터를 분석하는 중입니다."):
-            answer = ask(question, data, scope, client, model)
+            answer = ask(
+                question,
+                data,
+                scope,
+                client,
+                model,
+                web_search=web_search,
+                synthetic_data=st.session_state.get("data_override") is None,
+            )
         st.session_state["analyst_answer"] = (version, scope, answer)
 
     with st.container(border=True):
