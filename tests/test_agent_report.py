@@ -133,7 +133,7 @@ def test_connection_check_stops_without_credentials(tmp_path, monkeypatch, capsy
 
 
 def test_opt_in_search_cites_public_sources_and_isolates_sales_context(demo, scope):
-    question = "2025년 미국 판매량과 유가를 비교해 줘."
+    question = "2025년 11월 미국 판매량 급증과 유가를 비교해 줘."
     client = Mock()
     sentence = "WTI averaged $60.06 per barrel."
     url = "https://www.eia.gov/dnav/pet/hist/rwtcm.htm"
@@ -143,26 +143,56 @@ def test_opt_in_search_cites_public_sources_and_isolates_sales_context(demo, sco
         content=[SimpleNamespace(type="output_text", text=sentence, annotations=[annotation])],
     )
     search = client.with_options.return_value.responses.create
-    search.return_value = SimpleNamespace(
-        output=[SimpleNamespace(type="web_search_call", status="completed"), message]
-    )
+
+    def search_after_internal_analysis(**kwargs):
+        assert client.chat.completions.create.call_count == 2
+        return SimpleNamespace(
+            output=[SimpleNamespace(type="web_search_call", status="completed"), message]
+        )
+
+    search.side_effect = search_after_internal_analysis
     client.chat.completions.create.side_effect = [
-        reply(calls=[call("get_sales_summary", "{}")]),
-        reply("공개 유가 자료는 [1]을 참고하세요."),
+        reply(
+            calls=[
+                call(
+                    "get_sales_summary",
+                    '{"start":"2025-11","end":"2025-11","countries":["United States"]}',
+                )
+            ]
+        ),
+        reply("월간 판매량을 집계했습니다."),
+        reply("기유 중심으로 판매량이 증가했습니다. 같은 달 유가 자료는 [1]을 참고하세요."),
     ]
 
     answer = ask(question, demo, scope, client, "gpt-5.4-mini", web_search=True, synthetic_data=True)
     assert search.call_args.kwargs["model"] == "gpt-5.4-mini"
-    assert search.call_args.kwargs["input"] == question
+    search_input = search.call_args.kwargs["input"]
+    assert "2025-11 (United States, Base Oil)" in search_input
+    assert "Exclude retail sales" in search_input
+    assert "23880" not in search_input and question not in search_input
     assert search.call_args.kwargs["tool_choice"] == "required"
     assert search.call_args.kwargs["max_output_tokens"] == 4000
     assert answer.web_research.sources == (url,)
     assert f"[1](<{url}>)" in answer.text
-    assert len(answer.traces) == 1 and not answer.traces[0].error
+    assert [trace.name for trace in answer.traces] == ["get_sales_summary", "detect_anomalies"]
+    assert answer.traces[-1].result["rows"][0]["product"] == "Base Oil"
     messages = client.chat.completions.create.call_args.kwargs["messages"]
-    assert "dataset is synthetic" in messages[0]["content"]
-    assert sentence in messages[1]["content"]
-    assert "tool_call_id" in messages[-1]
+    payload = json.loads(messages[1]["content"])
+    assert payload["synthetic_sales"]
+    assert sentence in payload["cited_public_context"]
+    assert payload["internal_sales_evidence"][0]["total_ton"] == pytest.approx(23880.76)
+
+
+def test_market_research_is_skipped_without_matching_sales(demo, scope):
+    client = Mock()
+    client.chat.completions.create.side_effect = [
+        reply(calls=[call("get_sales_summary", '{"start":"2099-01","end":"2099-01"}')]),
+        reply("선택 조건에 해당하는 판매 기록이 없습니다."),
+    ]
+    answer = ask("2099년 1월 판매량과 유가", demo, scope, client, "gpt-5.4-mini", web_search=True)
+    assert answer.web_research is None
+    assert answer.web_notice == "검색 범위를 정할 수 있는 판매 계산 결과가 없습니다."
+    client.with_options.assert_not_called()
 
 
 def test_unavailable_web_search_falls_back_to_internal_calculations(demo, scope):

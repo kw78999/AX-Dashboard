@@ -131,7 +131,7 @@ python -m scripts.check_openai
 
 ### AI 영업 분석에서 웹 검색 사용
 
-Cloud Secrets에 `OPENAI_MODEL = "gpt-5.4-mini"`를 입력한 뒤, AI 영업 분석에서 **외부 웹 검색 포함**을 선택합니다. 앱은 Responses API의 `web_search`로 공개 자료를 조회하고, 판매 집계와 함께 해석한 결과에 출처 링크를 표시합니다. 앱이 검색 호출에 전달하는 입력은 질문 문구입니다. 판매 파일과 집계 결과는 별도의 분석 호출에서 사용합니다. 웹 검색 호출은 OpenAI 사용량에 반영됩니다. [OpenAI 웹 검색 가이드](https://developers.openai.com/api/docs/guides/tools-web-search)
+Cloud Secrets에 `OPENAI_MODEL = "gpt-5.4-mini"`를 입력한 뒤, AI 영업 분석에서 **외부 웹 검색 포함**을 선택합니다. 앱은 먼저 판매량을 집계하고, 확인한 국가·품목·기간과 이상치 시점을 기준으로 Responses API의 `web_search`를 실행합니다. 검색에는 판매 수치나 파일을 보내지 않습니다. 최종 답변은 내부 실적과 같은 기간의 공개 지표를 비교하고 출처 링크를 표시합니다. 웹 검색 호출은 OpenAI 사용량에 반영됩니다. [OpenAI 웹 검색 가이드](https://developers.openai.com/api/docs/guides/tools-web-search)
 
 **Report Generator**에서 **외부 웹 검색 포함**을 선택하면, 선택한 기간과 시장의 유가·정책금리·경기 지표·산업 이슈를 찾아 보고서의 **외부 경제·산업 동향**에 출처와 함께 넣습니다. Markdown과 Word 다운로드에도 외부 자료와 출처가 포함됩니다.
 

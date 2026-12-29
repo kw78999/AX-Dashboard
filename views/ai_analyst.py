@@ -58,7 +58,7 @@ def render(data, scope, client, model, version: int) -> None:
         web_search = st.checkbox(
             "외부 웹 검색 포함",
             value=True,
-            help="질문을 공개 자료 검색에 사용합니다. 검색 요청에는 판매 파일과 집계 결과가 포함되지 않습니다.",
+            help="판매 분석으로 확인한 기간·국가·품목을 기준으로 공개 자료를 검색합니다. 판매 수치는 검색에 보내지 않습니다.",
             disabled=client is None,
         )
         submitted = st.form_submit_button("질문 분석", type="primary", disabled=client is None)
