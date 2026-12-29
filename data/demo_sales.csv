@@ -1,0 +1,1201 @@
+﻿year,month,date,market,country,product,sales_volume_ton
+2022,1,2022-01-01,Domestic,South Korea,Base Oil,9936.58
+2022,1,2022-01-01,Domestic,South Korea,Lubricants,3935.18
+2022,1,2022-01-01,Overseas,United States,Base Oil,7793.43
+2022,1,2022-01-01,Overseas,United States,Lubricants,1948.88
+2022,1,2022-01-01,Overseas,China,Base Oil,9473.54
+2022,1,2022-01-01,Overseas,China,Lubricants,2286.04
+2022,1,2022-01-01,Overseas,Japan,Base Oil,5315.67
+2022,1,2022-01-01,Overseas,Japan,Lubricants,1568.3
+2022,1,2022-01-01,Overseas,India,Base Oil,4781.87
+2022,1,2022-01-01,Overseas,India,Lubricants,1392.15
+2022,1,2022-01-01,Overseas,Vietnam,Base Oil,2141.79
+2022,1,2022-01-01,Overseas,Vietnam,Lubricants,757.88
+2022,1,2022-01-01,Overseas,Singapore,Base Oil,3904.98
+2022,1,2022-01-01,Overseas,Singapore,Lubricants,601.85
+2022,1,2022-01-01,Overseas,Germany,Base Oil,3292.91
+2022,1,2022-01-01,Overseas,Germany,Lubricants,1096.49
+2022,1,2022-01-01,Overseas,Netherlands,Base Oil,2784.79
+2022,1,2022-01-01,Overseas,Netherlands,Lubricants,596.12
+2022,1,2022-01-01,Overseas,United Arab Emirates,Base Oil,2492.07
+2022,1,2022-01-01,Overseas,United Arab Emirates,Lubricants,755.89
+2022,2,2022-02-01,Domestic,South Korea,Base Oil,9596.31
+2022,2,2022-02-01,Domestic,South Korea,Lubricants,3763.25
+2022,2,2022-02-01,Overseas,United States,Base Oil,7858.37
+2022,2,2022-02-01,Overseas,United States,Lubricants,1750.4
+2022,2,2022-02-01,Overseas,China,Base Oil,9058.15
+2022,2,2022-02-01,Overseas,China,Lubricants,2308.42
+2022,2,2022-02-01,Overseas,Japan,Base Oil,5017.18
+2022,2,2022-02-01,Overseas,Japan,Lubricants,1530.24
+2022,2,2022-02-01,Overseas,India,Base Oil,4433.03
+2022,2,2022-02-01,Overseas,India,Lubricants,1330.68
+2022,2,2022-02-01,Overseas,Vietnam,Base Oil,1927.5
+2022,2,2022-02-01,Overseas,Vietnam,Lubricants,734.59
+2022,2,2022-02-01,Overseas,Singapore,Base Oil,3842.17
+2022,2,2022-02-01,Overseas,Singapore,Lubricants,590.62
+2022,2,2022-02-01,Overseas,Germany,Base Oil,3044.49
+2022,2,2022-02-01,Overseas,Germany,Lubricants,1078.62
+2022,2,2022-02-01,Overseas,Netherlands,Base Oil,2652.58
+2022,2,2022-02-01,Overseas,Netherlands,Lubricants,544.72
+2022,2,2022-02-01,Overseas,United Arab Emirates,Base Oil,2431.6
+2022,2,2022-02-01,Overseas,United Arab Emirates,Lubricants,766.58
+2022,3,2022-03-01,Domestic,South Korea,Base Oil,11498.97
+2022,3,2022-03-01,Domestic,South Korea,Lubricants,4420.27
+2022,3,2022-03-01,Overseas,United States,Base Oil,9039.93
+2022,3,2022-03-01,Overseas,United States,Lubricants,2254.32
+2022,3,2022-03-01,Overseas,China,Base Oil,10603.63
+2022,3,2022-03-01,Overseas,China,Lubricants,2727.09
+2022,3,2022-03-01,Overseas,Japan,Base Oil,6453.53
+2022,3,2022-03-01,Overseas,Japan,Lubricants,1747.53
+2022,3,2022-03-01,Overseas,India,Base Oil,5867.4
+2022,3,2022-03-01,Overseas,India,Lubricants,1791.31
+2022,3,2022-03-01,Overseas,Vietnam,Base Oil,2470.7
+2022,3,2022-03-01,Overseas,Vietnam,Lubricants,884.09
+2022,3,2022-03-01,Overseas,Singapore,Base Oil,4293.81
+2022,3,2022-03-01,Overseas,Singapore,Lubricants,719.54
+2022,3,2022-03-01,Overseas,Germany,Base Oil,3620.35
+2022,3,2022-03-01,Overseas,Germany,Lubricants,1290.61
+2022,3,2022-03-01,Overseas,Netherlands,Base Oil,3132.75
+2022,3,2022-03-01,Overseas,Netherlands,Lubricants,682.67
+2022,3,2022-03-01,Overseas,United Arab Emirates,Base Oil,2923.03
+2022,3,2022-03-01,Overseas,United Arab Emirates,Lubricants,896.17
+2022,4,2022-04-01,Domestic,South Korea,Base Oil,10852.34
+2022,4,2022-04-01,Domestic,South Korea,Lubricants,4261.03
+2022,4,2022-04-01,Overseas,United States,Base Oil,8822.36
+2022,4,2022-04-01,Overseas,United States,Lubricants,2006.0
+2022,4,2022-04-01,Overseas,China,Base Oil,9906.33
+2022,4,2022-04-01,Overseas,China,Lubricants,2709.86
+2022,4,2022-04-01,Overseas,Japan,Base Oil,5789.04
+2022,4,2022-04-01,Overseas,Japan,Lubricants,1764.46
+2022,4,2022-04-01,Overseas,India,Base Oil,5097.58
+2022,4,2022-04-01,Overseas,India,Lubricants,1588.6
+2022,4,2022-04-01,Overseas,Vietnam,Base Oil,2175.38
+2022,4,2022-04-01,Overseas,Vietnam,Lubricants,821.43
+2022,4,2022-04-01,Overseas,Singapore,Base Oil,4621.69
+2022,4,2022-04-01,Overseas,Singapore,Lubricants,667.43
+2022,4,2022-04-01,Overseas,Germany,Base Oil,3731.36
+2022,4,2022-04-01,Overseas,Germany,Lubricants,1278.48
+2022,4,2022-04-01,Overseas,Netherlands,Base Oil,3084.86
+2022,4,2022-04-01,Overseas,Netherlands,Lubricants,646.37
+2022,4,2022-04-01,Overseas,United Arab Emirates,Base Oil,2865.61
+2022,4,2022-04-01,Overseas,United Arab Emirates,Lubricants,884.96
+2022,5,2022-05-01,Domestic,South Korea,Base Oil,12231.47
+2022,5,2022-05-01,Domestic,South Korea,Lubricants,4514.91
+2022,5,2022-05-01,Overseas,United States,Base Oil,9481.38
+2022,5,2022-05-01,Overseas,United States,Lubricants,2238.09
+2022,5,2022-05-01,Overseas,China,Base Oil,10735.43
+2022,5,2022-05-01,Overseas,China,Lubricants,2624.32
+2022,5,2022-05-01,Overseas,Japan,Base Oil,6006.99
+2022,5,2022-05-01,Overseas,Japan,Lubricants,1826.01
+2022,5,2022-05-01,Overseas,India,Base Oil,5363.46
+2022,5,2022-05-01,Overseas,India,Lubricants,1695.35
+2022,5,2022-05-01,Overseas,Vietnam,Base Oil,2437.44
+2022,5,2022-05-01,Overseas,Vietnam,Lubricants,828.46
+2022,5,2022-05-01,Overseas,Singapore,Base Oil,4220.98
+2022,5,2022-05-01,Overseas,Singapore,Lubricants,685.31
+2022,5,2022-05-01,Overseas,Germany,Base Oil,3758.08
+2022,5,2022-05-01,Overseas,Germany,Lubricants,1411.94
+2022,5,2022-05-01,Overseas,Netherlands,Base Oil,3184.79
+2022,5,2022-05-01,Overseas,Netherlands,Lubricants,698.58
+2022,5,2022-05-01,Overseas,United Arab Emirates,Base Oil,2764.34
+2022,5,2022-05-01,Overseas,United Arab Emirates,Lubricants,903.71
+2022,6,2022-06-01,Domestic,South Korea,Base Oil,11151.25
+2022,6,2022-06-01,Domestic,South Korea,Lubricants,4725.71
+2022,6,2022-06-01,Overseas,United States,Base Oil,9942.86
+2022,6,2022-06-01,Overseas,United States,Lubricants,2231.88
+2022,6,2022-06-01,Overseas,China,Base Oil,11306.11
+2022,6,2022-06-01,Overseas,China,Lubricants,2812.75
+2022,6,2022-06-01,Overseas,Japan,Base Oil,6246.72
+2022,6,2022-06-01,Overseas,Japan,Lubricants,1912.65
+2022,6,2022-06-01,Overseas,India,Base Oil,5706.31
+2022,6,2022-06-01,Overseas,India,Lubricants,1762.05
+2022,6,2022-06-01,Overseas,Vietnam,Base Oil,2376.23
+2022,6,2022-06-01,Overseas,Vietnam,Lubricants,839.25
+2022,6,2022-06-01,Overseas,Singapore,Base Oil,4574.77
+2022,6,2022-06-01,Overseas,Singapore,Lubricants,716.83
+2022,6,2022-06-01,Overseas,Germany,Base Oil,3812.68
+2022,6,2022-06-01,Overseas,Germany,Lubricants,1428.59
+2022,6,2022-06-01,Overseas,Netherlands,Base Oil,3172.06
+2022,6,2022-06-01,Overseas,Netherlands,Lubricants,727.08
+2022,6,2022-06-01,Overseas,United Arab Emirates,Base Oil,3004.58
+2022,6,2022-06-01,Overseas,United Arab Emirates,Lubricants,970.96
+2022,7,2022-07-01,Domestic,South Korea,Base Oil,11259.89
+2022,7,2022-07-01,Domestic,South Korea,Lubricants,4173.34
+2022,7,2022-07-01,Overseas,United States,Base Oil,8636.58
+2022,7,2022-07-01,Overseas,United States,Lubricants,2089.58
+2022,7,2022-07-01,Overseas,China,Base Oil,10124.7
+2022,7,2022-07-01,Overseas,China,Lubricants,2616.36
+2022,7,2022-07-01,Overseas,Japan,Base Oil,5762.01
+2022,7,2022-07-01,Overseas,Japan,Lubricants,1774.2
+2022,7,2022-07-01,Overseas,India,Base Oil,5094.8
+2022,7,2022-07-01,Overseas,India,Lubricants,1470.02
+2022,7,2022-07-01,Overseas,Vietnam,Base Oil,2090.21
+2022,7,2022-07-01,Overseas,Vietnam,Lubricants,780.5
+2022,7,2022-07-01,Overseas,Singapore,Base Oil,4281.69
+2022,7,2022-07-01,Overseas,Singapore,Lubricants,624.53
+2022,7,2022-07-01,Overseas,Germany,Base Oil,3441.82
+2022,7,2022-07-01,Overseas,Germany,Lubricants,1297.32
+2022,7,2022-07-01,Overseas,Netherlands,Base Oil,3089.6
+2022,7,2022-07-01,Overseas,Netherlands,Lubricants,672.72
+2022,7,2022-07-01,Overseas,United Arab Emirates,Base Oil,2584.19
+2022,7,2022-07-01,Overseas,United Arab Emirates,Lubricants,791.78
+2022,8,2022-08-01,Domestic,South Korea,Base Oil,11051.46
+2022,8,2022-08-01,Domestic,South Korea,Lubricants,3889.58
+2022,8,2022-08-01,Overseas,United States,Base Oil,8578.92
+2022,8,2022-08-01,Overseas,United States,Lubricants,1956.04
+2022,8,2022-08-01,Overseas,China,Base Oil,9301.24
+2022,8,2022-08-01,Overseas,China,Lubricants,2527.51
+2022,8,2022-08-01,Overseas,Japan,Base Oil,5827.89
+2022,8,2022-08-01,Overseas,Japan,Lubricants,1647.57
+2022,8,2022-08-01,Overseas,India,Base Oil,4977.3
+2022,8,2022-08-01,Overseas,India,Lubricants,1470.48
+2022,8,2022-08-01,Overseas,Vietnam,Base Oil,2087.49
+2022,8,2022-08-01,Overseas,Vietnam,Lubricants,771.08
+2022,8,2022-08-01,Overseas,Singapore,Base Oil,4028.45
+2022,8,2022-08-01,Overseas,Singapore,Lubricants,612.08
+2022,8,2022-08-01,Overseas,Germany,Base Oil,3477.22
+2022,8,2022-08-01,Overseas,Germany,Lubricants,1113.49
+2022,8,2022-08-01,Overseas,Netherlands,Base Oil,2872.02
+2022,8,2022-08-01,Overseas,Netherlands,Lubricants,568.04
+2022,8,2022-08-01,Overseas,United Arab Emirates,Base Oil,2626.43
+2022,8,2022-08-01,Overseas,United Arab Emirates,Lubricants,843.05
+2022,9,2022-09-01,Domestic,South Korea,Base Oil,11767.65
+2022,9,2022-09-01,Domestic,South Korea,Lubricants,5011.81
+2022,9,2022-09-01,Overseas,United States,Base Oil,9659.16
+2022,9,2022-09-01,Overseas,United States,Lubricants,2114.05
+2022,9,2022-09-01,Overseas,China,Base Oil,11440.73
+2022,9,2022-09-01,Overseas,China,Lubricants,2619.22
+2022,9,2022-09-01,Overseas,Japan,Base Oil,6232.33
+2022,9,2022-09-01,Overseas,Japan,Lubricants,1859.32
+2022,9,2022-09-01,Overseas,India,Base Oil,5307.47
+2022,9,2022-09-01,Overseas,India,Lubricants,1714.1
+2022,9,2022-09-01,Overseas,Vietnam,Base Oil,2396.03
+2022,9,2022-09-01,Overseas,Vietnam,Lubricants,887.57
+2022,9,2022-09-01,Overseas,Singapore,Base Oil,4334.26
+2022,9,2022-09-01,Overseas,Singapore,Lubricants,735.53
+2022,9,2022-09-01,Overseas,Germany,Base Oil,3607.24
+2022,9,2022-09-01,Overseas,Germany,Lubricants,1234.9
+2022,9,2022-09-01,Overseas,Netherlands,Base Oil,3341.99
+2022,9,2022-09-01,Overseas,Netherlands,Lubricants,675.46
+2022,9,2022-09-01,Overseas,United Arab Emirates,Base Oil,2836.43
+2022,9,2022-09-01,Overseas,United Arab Emirates,Lubricants,981.97
+2022,10,2022-10-01,Domestic,South Korea,Base Oil,12311.7
+2022,10,2022-10-01,Domestic,South Korea,Lubricants,4826.74
+2022,10,2022-10-01,Overseas,United States,Base Oil,9981.97
+2022,10,2022-10-01,Overseas,United States,Lubricants,2205.55
+2022,10,2022-10-01,Overseas,China,Base Oil,11075.72
+2022,10,2022-10-01,Overseas,China,Lubricants,2896.06
+2022,10,2022-10-01,Overseas,Japan,Base Oil,6407.02
+2022,10,2022-10-01,Overseas,Japan,Lubricants,1869.0
+2022,10,2022-10-01,Overseas,India,Base Oil,4983.13
+2022,10,2022-10-01,Overseas,India,Lubricants,1729.06
+2022,10,2022-10-01,Overseas,Vietnam,Base Oil,2446.98
+2022,10,2022-10-01,Overseas,Vietnam,Lubricants,892.38
+2022,10,2022-10-01,Overseas,Singapore,Base Oil,4672.92
+2022,10,2022-10-01,Overseas,Singapore,Lubricants,737.24
+2022,10,2022-10-01,Overseas,Germany,Base Oil,3840.99
+2022,10,2022-10-01,Overseas,Germany,Lubricants,1291.7
+2022,10,2022-10-01,Overseas,Netherlands,Base Oil,3136.08
+2022,10,2022-10-01,Overseas,Netherlands,Lubricants,717.96
+2022,10,2022-10-01,Overseas,United Arab Emirates,Base Oil,2922.1
+2022,10,2022-10-01,Overseas,United Arab Emirates,Lubricants,961.01
+2022,11,2022-11-01,Domestic,South Korea,Base Oil,12273.12
+2022,11,2022-11-01,Domestic,South Korea,Lubricants,4959.88
+2022,11,2022-11-01,Overseas,United States,Base Oil,9930.45
+2022,11,2022-11-01,Overseas,United States,Lubricants,2348.07
+2022,11,2022-11-01,Overseas,China,Base Oil,11209.49
+2022,11,2022-11-01,Overseas,China,Lubricants,2979.82
+2022,11,2022-11-01,Overseas,Japan,Base Oil,6325.95
+2022,11,2022-11-01,Overseas,Japan,Lubricants,1996.49
+2022,11,2022-11-01,Overseas,India,Base Oil,5895.85
+2022,11,2022-11-01,Overseas,India,Lubricants,1763.69
+2022,11,2022-11-01,Overseas,Vietnam,Base Oil,2469.17
+2022,11,2022-11-01,Overseas,Vietnam,Lubricants,945.6
+2022,11,2022-11-01,Overseas,Singapore,Base Oil,4818.39
+2022,11,2022-11-01,Overseas,Singapore,Lubricants,730.92
+2022,11,2022-11-01,Overseas,Germany,Base Oil,3931.81
+2022,11,2022-11-01,Overseas,Germany,Lubricants,1404.66
+2022,11,2022-11-01,Overseas,Netherlands,Base Oil,3308.26
+2022,11,2022-11-01,Overseas,Netherlands,Lubricants,719.84
+2022,11,2022-11-01,Overseas,United Arab Emirates,Base Oil,2852.35
+2022,11,2022-11-01,Overseas,United Arab Emirates,Lubricants,955.78
+2022,12,2022-12-01,Domestic,South Korea,Base Oil,10768.93
+2022,12,2022-12-01,Domestic,South Korea,Lubricants,4367.96
+2022,12,2022-12-01,Overseas,United States,Base Oil,9027.77
+2022,12,2022-12-01,Overseas,United States,Lubricants,2089.74
+2022,12,2022-12-01,Overseas,China,Base Oil,10425.32
+2022,12,2022-12-01,Overseas,China,Lubricants,2616.75
+2022,12,2022-12-01,Overseas,Japan,Base Oil,5821.61
+2022,12,2022-12-01,Overseas,Japan,Lubricants,1731.41
+2022,12,2022-12-01,Overseas,India,Base Oil,5162.64
+2022,12,2022-12-01,Overseas,India,Lubricants,1589.74
+2022,12,2022-12-01,Overseas,Vietnam,Base Oil,2307.14
+2022,12,2022-12-01,Overseas,Vietnam,Lubricants,895.84
+2022,12,2022-12-01,Overseas,Singapore,Base Oil,4561.53
+2022,12,2022-12-01,Overseas,Singapore,Lubricants,721.84
+2022,12,2022-12-01,Overseas,Germany,Base Oil,3886.15
+2022,12,2022-12-01,Overseas,Germany,Lubricants,1227.02
+2022,12,2022-12-01,Overseas,Netherlands,Base Oil,3199.16
+2022,12,2022-12-01,Overseas,Netherlands,Lubricants,684.72
+2022,12,2022-12-01,Overseas,United Arab Emirates,Base Oil,2820.15
+2022,12,2022-12-01,Overseas,United Arab Emirates,Lubricants,964.58
+2023,1,2023-01-01,Domestic,South Korea,Base Oil,11455.79
+2023,1,2023-01-01,Domestic,South Korea,Lubricants,4245.41
+2023,1,2023-01-01,Overseas,United States,Base Oil,9245.11
+2023,1,2023-01-01,Overseas,United States,Lubricants,1991.43
+2023,1,2023-01-01,Overseas,China,Base Oil,8687.85
+2023,1,2023-01-01,Overseas,China,Lubricants,2325.39
+2023,1,2023-01-01,Overseas,Japan,Base Oil,5376.1
+2023,1,2023-01-01,Overseas,Japan,Lubricants,1524.27
+2023,1,2023-01-01,Overseas,India,Base Oil,5526.11
+2023,1,2023-01-01,Overseas,India,Lubricants,1718.4
+2023,1,2023-01-01,Overseas,Vietnam,Base Oil,2436.95
+2023,1,2023-01-01,Overseas,Vietnam,Lubricants,869.75
+2023,1,2023-01-01,Overseas,Singapore,Base Oil,4103.29
+2023,1,2023-01-01,Overseas,Singapore,Lubricants,639.68
+2023,1,2023-01-01,Overseas,Germany,Base Oil,3437.32
+2023,1,2023-01-01,Overseas,Germany,Lubricants,1159.3
+2023,1,2023-01-01,Overseas,Netherlands,Base Oil,3085.06
+2023,1,2023-01-01,Overseas,Netherlands,Lubricants,671.57
+2023,1,2023-01-01,Overseas,United Arab Emirates,Base Oil,2831.82
+2023,1,2023-01-01,Overseas,United Arab Emirates,Lubricants,842.14
+2023,2,2023-02-01,Domestic,South Korea,Base Oil,10128.53
+2023,2,2023-02-01,Domestic,South Korea,Lubricants,2054.83
+2023,2,2023-02-01,Overseas,United States,Base Oil,8163.78
+2023,2,2023-02-01,Overseas,United States,Lubricants,1989.49
+2023,2,2023-02-01,Overseas,China,Base Oil,8630.56
+2023,2,2023-02-01,Overseas,China,Lubricants,2099.1
+2023,2,2023-02-01,Overseas,Japan,Base Oil,4819.32
+2023,2,2023-02-01,Overseas,Japan,Lubricants,1441.23
+2023,2,2023-02-01,Overseas,India,Base Oil,5331.82
+2023,2,2023-02-01,Overseas,India,Lubricants,1604.65
+2023,2,2023-02-01,Overseas,Vietnam,Base Oil,2311.55
+2023,2,2023-02-01,Overseas,Vietnam,Lubricants,864.73
+2023,2,2023-02-01,Overseas,Singapore,Base Oil,3914.14
+2023,2,2023-02-01,Overseas,Singapore,Lubricants,612.65
+2023,2,2023-02-01,Overseas,Germany,Base Oil,3253.71
+2023,2,2023-02-01,Overseas,Germany,Lubricants,1117.58
+2023,2,2023-02-01,Overseas,Netherlands,Base Oil,2849.43
+2023,2,2023-02-01,Overseas,Netherlands,Lubricants,609.28
+2023,2,2023-02-01,Overseas,United Arab Emirates,Base Oil,2552.32
+2023,2,2023-02-01,Overseas,United Arab Emirates,Lubricants,863.35
+2023,3,2023-03-01,Domestic,South Korea,Base Oil,12412.07
+2023,3,2023-03-01,Domestic,South Korea,Lubricants,4757.31
+2023,3,2023-03-01,Overseas,United States,Base Oil,10231.43
+2023,3,2023-03-01,Overseas,United States,Lubricants,2278.76
+2023,3,2023-03-01,Overseas,China,Base Oil,10885.45
+2023,3,2023-03-01,Overseas,China,Lubricants,2709.72
+2023,3,2023-03-01,Overseas,Japan,Base Oil,6073.95
+2023,3,2023-03-01,Overseas,Japan,Lubricants,1840.37
+2023,3,2023-03-01,Overseas,India,Base Oil,6309.13
+2023,3,2023-03-01,Overseas,India,Lubricants,1921.43
+2023,3,2023-03-01,Overseas,Vietnam,Base Oil,2675.07
+2023,3,2023-03-01,Overseas,Vietnam,Lubricants,978.62
+2023,3,2023-03-01,Overseas,Singapore,Base Oil,4713.5
+2023,3,2023-03-01,Overseas,Singapore,Lubricants,722.78
+2023,3,2023-03-01,Overseas,Germany,Base Oil,3942.94
+2023,3,2023-03-01,Overseas,Germany,Lubricants,1384.35
+2023,3,2023-03-01,Overseas,Netherlands,Base Oil,3396.07
+2023,3,2023-03-01,Overseas,Netherlands,Lubricants,794.98
+2023,3,2023-03-01,Overseas,United Arab Emirates,Base Oil,3173.12
+2023,3,2023-03-01,Overseas,United Arab Emirates,Lubricants,1027.52
+2023,4,2023-04-01,Domestic,South Korea,Base Oil,11623.33
+2023,4,2023-04-01,Domestic,South Korea,Lubricants,4484.35
+2023,4,2023-04-01,Overseas,United States,Base Oil,10300.57
+2023,4,2023-04-01,Overseas,United States,Lubricants,2448.3
+2023,4,2023-04-01,Overseas,China,Base Oil,9915.97
+2023,4,2023-04-01,Overseas,China,Lubricants,2703.33
+2023,4,2023-04-01,Overseas,Japan,Base Oil,5900.87
+2023,4,2023-04-01,Overseas,Japan,Lubricants,1693.34
+2023,4,2023-04-01,Overseas,India,Base Oil,5970.68
+2023,4,2023-04-01,Overseas,India,Lubricants,1850.39
+2023,4,2023-04-01,Overseas,Vietnam,Base Oil,2576.22
+2023,4,2023-04-01,Overseas,Vietnam,Lubricants,1003.32
+2023,4,2023-04-01,Overseas,Singapore,Base Oil,4414.91
+2023,4,2023-04-01,Overseas,Singapore,Lubricants,718.77
+2023,4,2023-04-01,Overseas,Germany,Base Oil,3780.46
+2023,4,2023-04-01,Overseas,Germany,Lubricants,1324.36
+2023,4,2023-04-01,Overseas,Netherlands,Base Oil,3206.3
+2023,4,2023-04-01,Overseas,Netherlands,Lubricants,707.44
+2023,4,2023-04-01,Overseas,United Arab Emirates,Base Oil,3117.69
+2023,4,2023-04-01,Overseas,United Arab Emirates,Lubricants,974.9
+2023,5,2023-05-01,Domestic,South Korea,Base Oil,11784.32
+2023,5,2023-05-01,Domestic,South Korea,Lubricants,4845.82
+2023,5,2023-05-01,Overseas,United States,Base Oil,10443.75
+2023,5,2023-05-01,Overseas,United States,Lubricants,2400.15
+2023,5,2023-05-01,Overseas,China,Base Oil,10181.94
+2023,5,2023-05-01,Overseas,China,Lubricants,2670.37
+2023,5,2023-05-01,Overseas,Japan,Base Oil,5948.68
+2023,5,2023-05-01,Overseas,Japan,Lubricants,1871.14
+2023,5,2023-05-01,Overseas,India,Base Oil,6228.05
+2023,5,2023-05-01,Overseas,India,Lubricants,2114.2
+2023,5,2023-05-01,Overseas,Vietnam,Base Oil,2658.54
+2023,5,2023-05-01,Overseas,Vietnam,Lubricants,1047.77
+2023,5,2023-05-01,Overseas,Singapore,Base Oil,4787.84
+2023,5,2023-05-01,Overseas,Singapore,Lubricants,730.06
+2023,5,2023-05-01,Overseas,Germany,Base Oil,3753.62
+2023,5,2023-05-01,Overseas,Germany,Lubricants,1403.43
+2023,5,2023-05-01,Overseas,Netherlands,Base Oil,3506.57
+2023,5,2023-05-01,Overseas,Netherlands,Lubricants,727.28
+2023,5,2023-05-01,Overseas,United Arab Emirates,Base Oil,3087.62
+2023,5,2023-05-01,Overseas,United Arab Emirates,Lubricants,951.1
+2023,6,2023-06-01,Domestic,South Korea,Base Oil,12147.99
+2023,6,2023-06-01,Domestic,South Korea,Lubricants,5033.75
+2023,6,2023-06-01,Overseas,United States,Base Oil,10697.43
+2023,6,2023-06-01,Overseas,United States,Lubricants,2534.95
+2023,6,2023-06-01,Overseas,China,Base Oil,10379.84
+2023,6,2023-06-01,Overseas,China,Lubricants,2734.31
+2023,6,2023-06-01,Overseas,Japan,Base Oil,6446.87
+2023,6,2023-06-01,Overseas,Japan,Lubricants,1918.25
+2023,6,2023-06-01,Overseas,India,Base Oil,6003.46
+2023,6,2023-06-01,Overseas,India,Lubricants,2125.87
+2023,6,2023-06-01,Overseas,Vietnam,Base Oil,2661.51
+2023,6,2023-06-01,Overseas,Vietnam,Lubricants,1104.71
+2023,6,2023-06-01,Overseas,Singapore,Base Oil,5089.58
+2023,6,2023-06-01,Overseas,Singapore,Lubricants,793.8
+2023,6,2023-06-01,Overseas,Germany,Base Oil,4098.69
+2023,6,2023-06-01,Overseas,Germany,Lubricants,1546.75
+2023,6,2023-06-01,Overseas,Netherlands,Base Oil,3377.77
+2023,6,2023-06-01,Overseas,Netherlands,Lubricants,764.57
+2023,6,2023-06-01,Overseas,United Arab Emirates,Base Oil,3238.45
+2023,6,2023-06-01,Overseas,United Arab Emirates,Lubricants,1035.89
+2023,7,2023-07-01,Domestic,South Korea,Base Oil,12007.27
+2023,7,2023-07-01,Domestic,South Korea,Lubricants,4379.97
+2023,7,2023-07-01,Overseas,United States,Base Oil,9427.63
+2023,7,2023-07-01,Overseas,United States,Lubricants,2257.97
+2023,7,2023-07-01,Overseas,China,Base Oil,9920.7
+2023,7,2023-07-01,Overseas,China,Lubricants,2419.05
+2023,7,2023-07-01,Overseas,Japan,Base Oil,5635.29
+2023,7,2023-07-01,Overseas,Japan,Lubricants,1753.03
+2023,7,2023-07-01,Overseas,India,Base Oil,5650.17
+2023,7,2023-07-01,Overseas,India,Lubricants,1797.28
+2023,7,2023-07-01,Overseas,Vietnam,Base Oil,2454.26
+2023,7,2023-07-01,Overseas,Vietnam,Lubricants,933.45
+2023,7,2023-07-01,Overseas,Singapore,Base Oil,4391.64
+2023,7,2023-07-01,Overseas,Singapore,Lubricants,735.76
+2023,7,2023-07-01,Overseas,Germany,Base Oil,3751.08
+2023,7,2023-07-01,Overseas,Germany,Lubricants,1305.89
+2023,7,2023-07-01,Overseas,Netherlands,Base Oil,3179.0
+2023,7,2023-07-01,Overseas,Netherlands,Lubricants,698.29
+2023,7,2023-07-01,Overseas,United Arab Emirates,Base Oil,2981.5
+2023,7,2023-07-01,Overseas,United Arab Emirates,Lubricants,984.31
+2023,8,2023-08-01,Domestic,South Korea,Base Oil,11403.38
+2023,8,2023-08-01,Domestic,South Korea,Lubricants,4152.13
+2023,8,2023-08-01,Overseas,United States,Base Oil,8701.87
+2023,8,2023-08-01,Overseas,United States,Lubricants,2149.98
+2023,8,2023-08-01,Overseas,China,Base Oil,9325.52
+2023,8,2023-08-01,Overseas,China,Lubricants,2391.79
+2023,8,2023-08-01,Overseas,Japan,Base Oil,5461.13
+2023,8,2023-08-01,Overseas,Japan,Lubricants,1645.48
+2023,8,2023-08-01,Overseas,India,Base Oil,5834.38
+2023,8,2023-08-01,Overseas,India,Lubricants,1805.54
+2023,8,2023-08-01,Overseas,Vietnam,Base Oil,2549.32
+2023,8,2023-08-01,Overseas,Vietnam,Lubricants,848.71
+2023,8,2023-08-01,Overseas,Singapore,Base Oil,4055.53
+2023,8,2023-08-01,Overseas,Singapore,Lubricants,698.5
+2023,8,2023-08-01,Overseas,Germany,Base Oil,3600.43
+2023,8,2023-08-01,Overseas,Germany,Lubricants,1286.36
+2023,8,2023-08-01,Overseas,Netherlands,Base Oil,3074.76
+2023,8,2023-08-01,Overseas,Netherlands,Lubricants,642.74
+2023,8,2023-08-01,Overseas,United Arab Emirates,Base Oil,2868.23
+2023,8,2023-08-01,Overseas,United Arab Emirates,Lubricants,892.12
+2023,9,2023-09-01,Domestic,South Korea,Base Oil,11383.75
+2023,9,2023-09-01,Domestic,South Korea,Lubricants,4641.89
+2023,9,2023-09-01,Overseas,United States,Base Oil,10286.08
+2023,9,2023-09-01,Overseas,United States,Lubricants,2462.86
+2023,9,2023-09-01,Overseas,China,Base Oil,10745.49
+2023,9,2023-09-01,Overseas,China,Lubricants,2690.0
+2023,9,2023-09-01,Overseas,Japan,Base Oil,6192.71
+2023,9,2023-09-01,Overseas,Japan,Lubricants,1962.6
+2023,9,2023-09-01,Overseas,India,Base Oil,6125.56
+2023,9,2023-09-01,Overseas,India,Lubricants,1925.79
+2023,9,2023-09-01,Overseas,Vietnam,Base Oil,2631.24
+2023,9,2023-09-01,Overseas,Vietnam,Lubricants,1017.13
+2023,9,2023-09-01,Overseas,Singapore,Base Oil,4997.89
+2023,9,2023-09-01,Overseas,Singapore,Lubricants,739.35
+2023,9,2023-09-01,Overseas,Germany,Base Oil,4034.38
+2023,9,2023-09-01,Overseas,Germany,Lubricants,1385.52
+2023,9,2023-09-01,Overseas,Netherlands,Base Oil,3453.88
+2023,9,2023-09-01,Overseas,Netherlands,Lubricants,748.06
+2023,9,2023-09-01,Overseas,United Arab Emirates,Base Oil,3176.53
+2023,9,2023-09-01,Overseas,United Arab Emirates,Lubricants,1056.26
+2023,10,2023-10-01,Domestic,South Korea,Base Oil,12034.93
+2023,10,2023-10-01,Domestic,South Korea,Lubricants,5221.39
+2023,10,2023-10-01,Overseas,United States,Base Oil,10882.6
+2023,10,2023-10-01,Overseas,United States,Lubricants,2444.84
+2023,10,2023-10-01,Overseas,China,Base Oil,10660.45
+2023,10,2023-10-01,Overseas,China,Lubricants,2661.28
+2023,10,2023-10-01,Overseas,Japan,Base Oil,6296.53
+2023,10,2023-10-01,Overseas,Japan,Lubricants,1855.74
+2023,10,2023-10-01,Overseas,India,Base Oil,6612.89
+2023,10,2023-10-01,Overseas,India,Lubricants,2262.34
+2023,10,2023-10-01,Overseas,Vietnam,Base Oil,2887.66
+2023,10,2023-10-01,Overseas,Vietnam,Lubricants,1082.15
+2023,10,2023-10-01,Overseas,Singapore,Base Oil,4683.71
+2023,10,2023-10-01,Overseas,Singapore,Lubricants,784.15
+2023,10,2023-10-01,Overseas,Germany,Base Oil,4135.64
+2023,10,2023-10-01,Overseas,Germany,Lubricants,1453.36
+2023,10,2023-10-01,Overseas,Netherlands,Base Oil,3513.53
+2023,10,2023-10-01,Overseas,Netherlands,Lubricants,718.36
+2023,10,2023-10-01,Overseas,United Arab Emirates,Base Oil,3126.99
+2023,10,2023-10-01,Overseas,United Arab Emirates,Lubricants,1007.08
+2023,11,2023-11-01,Domestic,South Korea,Base Oil,13450.74
+2023,11,2023-11-01,Domestic,South Korea,Lubricants,5236.12
+2023,11,2023-11-01,Overseas,United States,Base Oil,11099.19
+2023,11,2023-11-01,Overseas,United States,Lubricants,2570.86
+2023,11,2023-11-01,Overseas,China,Base Oil,10293.61
+2023,11,2023-11-01,Overseas,China,Lubricants,2866.43
+2023,11,2023-11-01,Overseas,Japan,Base Oil,6324.96
+2023,11,2023-11-01,Overseas,Japan,Lubricants,1932.88
+2023,11,2023-11-01,Overseas,India,Base Oil,6657.31
+2023,11,2023-11-01,Overseas,India,Lubricants,2136.87
+2023,11,2023-11-01,Overseas,Vietnam,Base Oil,2816.55
+2023,11,2023-11-01,Overseas,Vietnam,Lubricants,1067.25
+2023,11,2023-11-01,Overseas,Singapore,Base Oil,4803.49
+2023,11,2023-11-01,Overseas,Singapore,Lubricants,801.85
+2023,11,2023-11-01,Overseas,Germany,Base Oil,4257.85
+2023,11,2023-11-01,Overseas,Germany,Lubricants,1432.84
+2023,11,2023-11-01,Overseas,Netherlands,Base Oil,3523.18
+2023,11,2023-11-01,Overseas,Netherlands,Lubricants,780.77
+2023,11,2023-11-01,Overseas,United Arab Emirates,Base Oil,3287.98
+2023,11,2023-11-01,Overseas,United Arab Emirates,Lubricants,1084.94
+2023,12,2023-12-01,Domestic,South Korea,Base Oil,12469.13
+2023,12,2023-12-01,Domestic,South Korea,Lubricants,4754.36
+2023,12,2023-12-01,Overseas,United States,Base Oil,9736.9
+2023,12,2023-12-01,Overseas,United States,Lubricants,2217.35
+2023,12,2023-12-01,Overseas,China,Base Oil,9939.62
+2023,12,2023-12-01,Overseas,China,Lubricants,2719.9
+2023,12,2023-12-01,Overseas,Japan,Base Oil,6018.34
+2023,12,2023-12-01,Overseas,Japan,Lubricants,1684.97
+2023,12,2023-12-01,Overseas,India,Base Oil,5892.34
+2023,12,2023-12-01,Overseas,India,Lubricants,1945.61
+2023,12,2023-12-01,Overseas,Vietnam,Base Oil,2716.17
+2023,12,2023-12-01,Overseas,Vietnam,Lubricants,1000.19
+2023,12,2023-12-01,Overseas,Singapore,Base Oil,4615.6
+2023,12,2023-12-01,Overseas,Singapore,Lubricants,755.12
+2023,12,2023-12-01,Overseas,Germany,Base Oil,3949.61
+2023,12,2023-12-01,Overseas,Germany,Lubricants,1343.34
+2023,12,2023-12-01,Overseas,Netherlands,Base Oil,3381.04
+2023,12,2023-12-01,Overseas,Netherlands,Lubricants,692.74
+2023,12,2023-12-01,Overseas,United Arab Emirates,Base Oil,2958.48
+2023,12,2023-12-01,Overseas,United Arab Emirates,Lubricants,1025.45
+2024,1,2024-01-01,Domestic,South Korea,Base Oil,9890.06
+2024,1,2024-01-01,Domestic,South Korea,Lubricants,4121.81
+2024,1,2024-01-01,Overseas,United States,Base Oil,9455.49
+2024,1,2024-01-01,Overseas,United States,Lubricants,2222.5
+2024,1,2024-01-01,Overseas,China,Base Oil,7962.79
+2024,1,2024-01-01,Overseas,China,Lubricants,2144.92
+2024,1,2024-01-01,Overseas,Japan,Base Oil,5094.84
+2024,1,2024-01-01,Overseas,Japan,Lubricants,1615.4
+2024,1,2024-01-01,Overseas,India,Base Oil,5893.56
+2024,1,2024-01-01,Overseas,India,Lubricants,1878.1
+2024,1,2024-01-01,Overseas,Vietnam,Base Oil,2567.99
+2024,1,2024-01-01,Overseas,Vietnam,Lubricants,940.1
+2024,1,2024-01-01,Overseas,Singapore,Base Oil,3971.73
+2024,1,2024-01-01,Overseas,Singapore,Lubricants,659.86
+2024,1,2024-01-01,Overseas,Germany,Base Oil,3419.79
+2024,1,2024-01-01,Overseas,Germany,Lubricants,1108.34
+2024,1,2024-01-01,Overseas,Netherlands,Base Oil,2936.93
+2024,1,2024-01-01,Overseas,Netherlands,Lubricants,610.83
+2024,1,2024-01-01,Overseas,United Arab Emirates,Base Oil,2936.38
+2024,1,2024-01-01,Overseas,United Arab Emirates,Lubricants,976.48
+2024,2,2024-02-01,Domestic,South Korea,Base Oil,10569.67
+2024,2,2024-02-01,Domestic,South Korea,Lubricants,3956.92
+2024,2,2024-02-01,Overseas,United States,Base Oil,8640.99
+2024,2,2024-02-01,Overseas,United States,Lubricants,1967.73
+2024,2,2024-02-01,Overseas,China,Base Oil,7661.09
+2024,2,2024-02-01,Overseas,China,Lubricants,2031.12
+2024,2,2024-02-01,Overseas,Japan,Base Oil,5092.57
+2024,2,2024-02-01,Overseas,Japan,Lubricants,1367.08
+2024,2,2024-02-01,Overseas,India,Base Oil,5883.63
+2024,2,2024-02-01,Overseas,India,Lubricants,1891.72
+2024,2,2024-02-01,Overseas,Vietnam,Base Oil,2440.68
+2024,2,2024-02-01,Overseas,Vietnam,Lubricants,1011.26
+2024,2,2024-02-01,Overseas,Singapore,Base Oil,4026.09
+2024,2,2024-02-01,Overseas,Singapore,Lubricants,605.44
+2024,2,2024-02-01,Overseas,Germany,Base Oil,3288.37
+2024,2,2024-02-01,Overseas,Germany,Lubricants,1135.45
+2024,2,2024-02-01,Overseas,Netherlands,Base Oil,2791.86
+2024,2,2024-02-01,Overseas,Netherlands,Lubricants,605.34
+2024,2,2024-02-01,Overseas,United Arab Emirates,Base Oil,2853.43
+2024,2,2024-02-01,Overseas,United Arab Emirates,Lubricants,872.47
+2024,3,2024-03-01,Domestic,South Korea,Base Oil,11951.02
+2024,3,2024-03-01,Domestic,South Korea,Lubricants,4678.01
+2024,3,2024-03-01,Overseas,United States,Base Oil,11054.73
+2024,3,2024-03-01,Overseas,United States,Lubricants,2514.27
+2024,3,2024-03-01,Overseas,China,Base Oil,9419.72
+2024,3,2024-03-01,Overseas,China,Lubricants,2507.97
+2024,3,2024-03-01,Overseas,Japan,Base Oil,5490.88
+2024,3,2024-03-01,Overseas,Japan,Lubricants,1768.69
+2024,3,2024-03-01,Overseas,India,Base Oil,7175.26
+2024,3,2024-03-01,Overseas,India,Lubricants,2250.13
+2024,3,2024-03-01,Overseas,Vietnam,Base Oil,2962.73
+2024,3,2024-03-01,Overseas,Vietnam,Lubricants,1147.92
+2024,3,2024-03-01,Overseas,Singapore,Base Oil,4376.48
+2024,3,2024-03-01,Overseas,Singapore,Lubricants,757.17
+2024,3,2024-03-01,Overseas,Germany,Base Oil,3651.34
+2024,3,2024-03-01,Overseas,Germany,Lubricants,1425.94
+2024,3,2024-03-01,Overseas,Netherlands,Base Oil,3345.61
+2024,3,2024-03-01,Overseas,Netherlands,Lubricants,731.43
+2024,3,2024-03-01,Overseas,United Arab Emirates,Base Oil,3216.85
+2024,3,2024-03-01,Overseas,United Arab Emirates,Lubricants,1084.24
+2024,4,2024-04-01,Domestic,South Korea,Base Oil,11212.68
+2024,4,2024-04-01,Domestic,South Korea,Lubricants,4423.69
+2024,4,2024-04-01,Overseas,United States,Base Oil,9959.56
+2024,4,2024-04-01,Overseas,United States,Lubricants,2508.63
+2024,4,2024-04-01,Overseas,China,Base Oil,9593.52
+2024,4,2024-04-01,Overseas,China,Lubricants,2405.37
+2024,4,2024-04-01,Overseas,Japan,Base Oil,5774.81
+2024,4,2024-04-01,Overseas,Japan,Lubricants,1790.75
+2024,4,2024-04-01,Overseas,India,Base Oil,6348.59
+2024,4,2024-04-01,Overseas,India,Lubricants,2065.15
+2024,4,2024-04-01,Overseas,Vietnam,Base Oil,2772.6
+2024,4,2024-04-01,Overseas,Vietnam,Lubricants,1024.71
+2024,4,2024-04-01,Overseas,Singapore,Base Oil,4509.61
+2024,4,2024-04-01,Overseas,Singapore,Lubricants,688.8
+2024,4,2024-04-01,Overseas,Germany,Base Oil,3633.32
+2024,4,2024-04-01,Overseas,Germany,Lubricants,1346.81
+2024,4,2024-04-01,Overseas,Netherlands,Base Oil,3379.7
+2024,4,2024-04-01,Overseas,Netherlands,Lubricants,698.48
+2024,4,2024-04-01,Overseas,United Arab Emirates,Base Oil,3046.95
+2024,4,2024-04-01,Overseas,United Arab Emirates,Lubricants,1051.25
+2024,5,2024-05-01,Domestic,South Korea,Base Oil,13007.96
+2024,5,2024-05-01,Domestic,South Korea,Lubricants,4927.16
+2024,5,2024-05-01,Overseas,United States,Base Oil,10052.63
+2024,5,2024-05-01,Overseas,United States,Lubricants,2565.44
+2024,5,2024-05-01,Overseas,China,Base Oil,10251.25
+2024,5,2024-05-01,Overseas,China,Lubricants,2520.52
+2024,5,2024-05-01,Overseas,Japan,Base Oil,6090.64
+2024,5,2024-05-01,Overseas,Japan,Lubricants,1888.33
+2024,5,2024-05-01,Overseas,India,Base Oil,7164.86
+2024,5,2024-05-01,Overseas,India,Lubricants,2381.06
+2024,5,2024-05-01,Overseas,Vietnam,Base Oil,2914.48
+2024,5,2024-05-01,Overseas,Vietnam,Lubricants,1136.39
+2024,5,2024-05-01,Overseas,Singapore,Base Oil,4689.08
+2024,5,2024-05-01,Overseas,Singapore,Lubricants,761.2
+2024,5,2024-05-01,Overseas,Germany,Base Oil,3907.91
+2024,5,2024-05-01,Overseas,Germany,Lubricants,1390.62
+2024,5,2024-05-01,Overseas,Netherlands,Base Oil,3426.0
+2024,5,2024-05-01,Overseas,Netherlands,Lubricants,747.78
+2024,5,2024-05-01,Overseas,United Arab Emirates,Base Oil,3298.74
+2024,5,2024-05-01,Overseas,United Arab Emirates,Lubricants,1091.23
+2024,6,2024-06-01,Domestic,South Korea,Base Oil,12372.36
+2024,6,2024-06-01,Domestic,South Korea,Lubricants,4949.06
+2024,6,2024-06-01,Overseas,United States,Base Oil,10773.68
+2024,6,2024-06-01,Overseas,United States,Lubricants,2517.23
+2024,6,2024-06-01,Overseas,China,Base Oil,9386.72
+2024,6,2024-06-01,Overseas,China,Lubricants,2585.53
+2024,6,2024-06-01,Overseas,Japan,Base Oil,5981.28
+2024,6,2024-06-01,Overseas,Japan,Lubricants,1747.98
+2024,6,2024-06-01,Overseas,India,Base Oil,7241.19
+2024,6,2024-06-01,Overseas,India,Lubricants,2304.74
+2024,6,2024-06-01,Overseas,Vietnam,Base Oil,2860.03
+2024,6,2024-06-01,Overseas,Vietnam,Lubricants,1212.83
+2024,6,2024-06-01,Overseas,Singapore,Base Oil,5004.94
+2024,6,2024-06-01,Overseas,Singapore,Lubricants,758.85
+2024,6,2024-06-01,Overseas,Germany,Base Oil,3884.54
+2024,6,2024-06-01,Overseas,Germany,Lubricants,1426.08
+2024,6,2024-06-01,Overseas,Netherlands,Base Oil,3616.37
+2024,6,2024-06-01,Overseas,Netherlands,Lubricants,789.1
+2024,6,2024-06-01,Overseas,United Arab Emirates,Base Oil,3303.87
+2024,6,2024-06-01,Overseas,United Arab Emirates,Lubricants,1179.72
+2024,7,2024-07-01,Domestic,South Korea,Base Oil,11362.59
+2024,7,2024-07-01,Domestic,South Korea,Lubricants,4428.34
+2024,7,2024-07-01,Overseas,United States,Base Oil,10211.18
+2024,7,2024-07-01,Overseas,United States,Lubricants,2223.86
+2024,7,2024-07-01,Overseas,China,Base Oil,8732.36
+2024,7,2024-07-01,Overseas,China,Lubricants,2316.59
+2024,7,2024-07-01,Overseas,Japan,Base Oil,5450.78
+2024,7,2024-07-01,Overseas,Japan,Lubricants,1783.82
+2024,7,2024-07-01,Overseas,India,Base Oil,6497.5
+2024,7,2024-07-01,Overseas,India,Lubricants,2135.36
+2024,7,2024-07-01,Overseas,Vietnam,Base Oil,2581.76
+2024,7,2024-07-01,Overseas,Vietnam,Lubricants,1041.59
+2024,7,2024-07-01,Overseas,Singapore,Base Oil,4303.37
+2024,7,2024-07-01,Overseas,Singapore,Lubricants,749.34
+2024,7,2024-07-01,Overseas,Germany,Base Oil,3547.9
+2024,7,2024-07-01,Overseas,Germany,Lubricants,1332.91
+2024,7,2024-07-01,Overseas,Netherlands,Base Oil,3352.12
+2024,7,2024-07-01,Overseas,Netherlands,Lubricants,700.93
+2024,7,2024-07-01,Overseas,United Arab Emirates,Base Oil,2930.72
+2024,7,2024-07-01,Overseas,United Arab Emirates,Lubricants,1031.11
+2024,8,2024-08-01,Domestic,South Korea,Base Oil,10938.03
+2024,8,2024-08-01,Domestic,South Korea,Lubricants,4247.92
+2024,8,2024-08-01,Overseas,United States,Base Oil,9814.23
+2024,8,2024-08-01,Overseas,United States,Lubricants,2261.0
+2024,8,2024-08-01,Overseas,China,Base Oil,3428.75
+2024,8,2024-08-01,Overseas,China,Lubricants,2169.01
+2024,8,2024-08-01,Overseas,Japan,Base Oil,5287.47
+2024,8,2024-08-01,Overseas,Japan,Lubricants,1575.62
+2024,8,2024-08-01,Overseas,India,Base Oil,6342.76
+2024,8,2024-08-01,Overseas,India,Lubricants,2094.32
+2024,8,2024-08-01,Overseas,Vietnam,Base Oil,2633.47
+2024,8,2024-08-01,Overseas,Vietnam,Lubricants,995.09
+2024,8,2024-08-01,Overseas,Singapore,Base Oil,4466.77
+2024,8,2024-08-01,Overseas,Singapore,Lubricants,670.95
+2024,8,2024-08-01,Overseas,Germany,Base Oil,3523.85
+2024,8,2024-08-01,Overseas,Germany,Lubricants,1245.31
+2024,8,2024-08-01,Overseas,Netherlands,Base Oil,3102.8
+2024,8,2024-08-01,Overseas,Netherlands,Lubricants,681.02
+2024,8,2024-08-01,Overseas,United Arab Emirates,Base Oil,3042.84
+2024,8,2024-08-01,Overseas,United Arab Emirates,Lubricants,965.1
+2024,9,2024-09-01,Domestic,South Korea,Base Oil,11719.02
+2024,9,2024-09-01,Domestic,South Korea,Lubricants,4822.95
+2024,9,2024-09-01,Overseas,United States,Base Oil,10280.95
+2024,9,2024-09-01,Overseas,United States,Lubricants,2512.56
+2024,9,2024-09-01,Overseas,China,Base Oil,9198.98
+2024,9,2024-09-01,Overseas,China,Lubricants,2369.63
+2024,9,2024-09-01,Overseas,Japan,Base Oil,5818.14
+2024,9,2024-09-01,Overseas,Japan,Lubricants,1792.46
+2024,9,2024-09-01,Overseas,India,Base Oil,6518.58
+2024,9,2024-09-01,Overseas,India,Lubricants,2217.77
+2024,9,2024-09-01,Overseas,Vietnam,Base Oil,2852.51
+2024,9,2024-09-01,Overseas,Vietnam,Lubricants,1029.7
+2024,9,2024-09-01,Overseas,Singapore,Base Oil,4713.25
+2024,9,2024-09-01,Overseas,Singapore,Lubricants,755.67
+2024,9,2024-09-01,Overseas,Germany,Base Oil,3897.91
+2024,9,2024-09-01,Overseas,Germany,Lubricants,1404.31
+2024,9,2024-09-01,Overseas,Netherlands,Base Oil,3271.27
+2024,9,2024-09-01,Overseas,Netherlands,Lubricants,754.86
+2024,9,2024-09-01,Overseas,United Arab Emirates,Base Oil,3115.62
+2024,9,2024-09-01,Overseas,United Arab Emirates,Lubricants,1107.99
+2024,10,2024-10-01,Domestic,South Korea,Base Oil,11799.27
+2024,10,2024-10-01,Domestic,South Korea,Lubricants,4807.3
+2024,10,2024-10-01,Overseas,United States,Base Oil,11007.09
+2024,10,2024-10-01,Overseas,United States,Lubricants,2714.61
+2024,10,2024-10-01,Overseas,China,Base Oil,9574.96
+2024,10,2024-10-01,Overseas,China,Lubricants,2546.5
+2024,10,2024-10-01,Overseas,Japan,Base Oil,5645.1
+2024,10,2024-10-01,Overseas,Japan,Lubricants,1916.11
+2024,10,2024-10-01,Overseas,India,Base Oil,7046.56
+2024,10,2024-10-01,Overseas,India,Lubricants,2336.74
+2024,10,2024-10-01,Overseas,Vietnam,Base Oil,3069.65
+2024,10,2024-10-01,Overseas,Vietnam,Lubricants,1113.08
+2024,10,2024-10-01,Overseas,Singapore,Base Oil,4744.81
+2024,10,2024-10-01,Overseas,Singapore,Lubricants,776.45
+2024,10,2024-10-01,Overseas,Germany,Base Oil,3892.02
+2024,10,2024-10-01,Overseas,Germany,Lubricants,1371.81
+2024,10,2024-10-01,Overseas,Netherlands,Base Oil,3562.97
+2024,10,2024-10-01,Overseas,Netherlands,Lubricants,765.83
+2024,10,2024-10-01,Overseas,United Arab Emirates,Base Oil,3460.74
+2024,10,2024-10-01,Overseas,United Arab Emirates,Lubricants,1204.44
+2024,11,2024-11-01,Domestic,South Korea,Base Oil,12324.09
+2024,11,2024-11-01,Domestic,South Korea,Lubricants,5202.39
+2024,11,2024-11-01,Overseas,United States,Base Oil,11303.67
+2024,11,2024-11-01,Overseas,United States,Lubricants,2724.98
+2024,11,2024-11-01,Overseas,China,Base Oil,9851.82
+2024,11,2024-11-01,Overseas,China,Lubricants,2689.2
+2024,11,2024-11-01,Overseas,Japan,Base Oil,6352.39
+2024,11,2024-11-01,Overseas,Japan,Lubricants,1879.15
+2024,11,2024-11-01,Overseas,India,Base Oil,7682.51
+2024,11,2024-11-01,Overseas,India,Lubricants,2479.21
+2024,11,2024-11-01,Overseas,Vietnam,Base Oil,3056.59
+2024,11,2024-11-01,Overseas,Vietnam,Lubricants,1127.05
+2024,11,2024-11-01,Overseas,Singapore,Base Oil,4956.83
+2024,11,2024-11-01,Overseas,Singapore,Lubricants,778.71
+2024,11,2024-11-01,Overseas,Germany,Base Oil,4115.15
+2024,11,2024-11-01,Overseas,Germany,Lubricants,1582.44
+2024,11,2024-11-01,Overseas,Netherlands,Base Oil,3758.88
+2024,11,2024-11-01,Overseas,Netherlands,Lubricants,789.11
+2024,11,2024-11-01,Overseas,United Arab Emirates,Base Oil,3437.21
+2024,11,2024-11-01,Overseas,United Arab Emirates,Lubricants,1184.14
+2024,12,2024-12-01,Domestic,South Korea,Base Oil,10742.45
+2024,12,2024-12-01,Domestic,South Korea,Lubricants,4612.39
+2024,12,2024-12-01,Overseas,United States,Base Oil,10210.67
+2024,12,2024-12-01,Overseas,United States,Lubricants,2508.05
+2024,12,2024-12-01,Overseas,China,Base Oil,9036.02
+2024,12,2024-12-01,Overseas,China,Lubricants,2475.62
+2024,12,2024-12-01,Overseas,Japan,Base Oil,5642.52
+2024,12,2024-12-01,Overseas,Japan,Lubricants,1806.1
+2024,12,2024-12-01,Overseas,India,Base Oil,7191.33
+2024,12,2024-12-01,Overseas,India,Lubricants,2333.59
+2024,12,2024-12-01,Overseas,Vietnam,Base Oil,2891.24
+2024,12,2024-12-01,Overseas,Vietnam,Lubricants,1143.42
+2024,12,2024-12-01,Overseas,Singapore,Base Oil,4541.1
+2024,12,2024-12-01,Overseas,Singapore,Lubricants,713.38
+2024,12,2024-12-01,Overseas,Germany,Base Oil,3643.69
+2024,12,2024-12-01,Overseas,Germany,Lubricants,1405.6
+2024,12,2024-12-01,Overseas,Netherlands,Base Oil,3519.24
+2024,12,2024-12-01,Overseas,Netherlands,Lubricants,705.35
+2024,12,2024-12-01,Overseas,United Arab Emirates,Base Oil,3240.79
+2024,12,2024-12-01,Overseas,United Arab Emirates,Lubricants,1021.15
+2025,1,2025-01-01,Domestic,South Korea,Base Oil,10621.09
+2025,1,2025-01-01,Domestic,South Korea,Lubricants,4570.16
+2025,1,2025-01-01,Overseas,United States,Base Oil,10306.76
+2025,1,2025-01-01,Overseas,United States,Lubricants,2409.36
+2025,1,2025-01-01,Overseas,China,Base Oil,8789.1
+2025,1,2025-01-01,Overseas,China,Lubricants,2154.25
+2025,1,2025-01-01,Overseas,Japan,Base Oil,5278.09
+2025,1,2025-01-01,Overseas,Japan,Lubricants,1612.06
+2025,1,2025-01-01,Overseas,India,Base Oil,7242.61
+2025,1,2025-01-01,Overseas,India,Lubricants,2657.16
+2025,1,2025-01-01,Overseas,Vietnam,Base Oil,2945.13
+2025,1,2025-01-01,Overseas,Vietnam,Lubricants,1205.63
+2025,1,2025-01-01,Overseas,Singapore,Base Oil,4461.4
+2025,1,2025-01-01,Overseas,Singapore,Lubricants,647.95
+2025,1,2025-01-01,Overseas,Germany,Base Oil,3548.01
+2025,1,2025-01-01,Overseas,Germany,Lubricants,1389.98
+2025,1,2025-01-01,Overseas,Netherlands,Base Oil,3436.74
+2025,1,2025-01-01,Overseas,Netherlands,Lubricants,704.54
+2025,1,2025-01-01,Overseas,United Arab Emirates,Base Oil,3417.18
+2025,1,2025-01-01,Overseas,United Arab Emirates,Lubricants,1035.86
+2025,2,2025-02-01,Domestic,South Korea,Base Oil,10998.26
+2025,2,2025-02-01,Domestic,South Korea,Lubricants,4224.2
+2025,2,2025-02-01,Overseas,United States,Base Oil,10292.91
+2025,2,2025-02-01,Overseas,United States,Lubricants,2122.8
+2025,2,2025-02-01,Overseas,China,Base Oil,8116.56
+2025,2,2025-02-01,Overseas,China,Lubricants,2043.58
+2025,2,2025-02-01,Overseas,Japan,Base Oil,5371.47
+2025,2,2025-02-01,Overseas,Japan,Lubricants,1541.71
+2025,2,2025-02-01,Overseas,India,Base Oil,6623.3
+2025,2,2025-02-01,Overseas,India,Lubricants,2499.82
+2025,2,2025-02-01,Overseas,Vietnam,Base Oil,2847.24
+2025,2,2025-02-01,Overseas,Vietnam,Lubricants,1109.7
+2025,2,2025-02-01,Overseas,Singapore,Base Oil,4222.72
+2025,2,2025-02-01,Overseas,Singapore,Lubricants,637.64
+2025,2,2025-02-01,Overseas,Germany,Base Oil,3636.07
+2025,2,2025-02-01,Overseas,Germany,Lubricants,1270.09
+2025,2,2025-02-01,Overseas,Netherlands,Base Oil,3162.96
+2025,2,2025-02-01,Overseas,Netherlands,Lubricants,646.03
+2025,2,2025-02-01,Overseas,United Arab Emirates,Base Oil,3263.94
+2025,2,2025-02-01,Overseas,United Arab Emirates,Lubricants,1047.29
+2025,3,2025-03-01,Domestic,South Korea,Base Oil,11979.36
+2025,3,2025-03-01,Domestic,South Korea,Lubricants,5122.76
+2025,3,2025-03-01,Overseas,United States,Base Oil,11465.95
+2025,3,2025-03-01,Overseas,United States,Lubricants,3021.14
+2025,3,2025-03-01,Overseas,China,Base Oil,9380.15
+2025,3,2025-03-01,Overseas,China,Lubricants,2460.36
+2025,3,2025-03-01,Overseas,Japan,Base Oil,5860.88
+2025,3,2025-03-01,Overseas,Japan,Lubricants,1908.49
+2025,3,2025-03-01,Overseas,India,Base Oil,7948.09
+2025,3,2025-03-01,Overseas,India,Lubricants,3297.99
+2025,3,2025-03-01,Overseas,Vietnam,Base Oil,3198.86
+2025,3,2025-03-01,Overseas,Vietnam,Lubricants,1292.73
+2025,3,2025-03-01,Overseas,Singapore,Base Oil,5285.52
+2025,3,2025-03-01,Overseas,Singapore,Lubricants,796.6
+2025,3,2025-03-01,Overseas,Germany,Base Oil,4249.89
+2025,3,2025-03-01,Overseas,Germany,Lubricants,1611.08
+2025,3,2025-03-01,Overseas,Netherlands,Base Oil,3558.39
+2025,3,2025-03-01,Overseas,Netherlands,Lubricants,788.74
+2025,3,2025-03-01,Overseas,United Arab Emirates,Base Oil,3665.0
+2025,3,2025-03-01,Overseas,United Arab Emirates,Lubricants,1228.12
+2025,4,2025-04-01,Domestic,South Korea,Base Oil,12252.96
+2025,4,2025-04-01,Domestic,South Korea,Lubricants,4912.83
+2025,4,2025-04-01,Overseas,United States,Base Oil,11546.34
+2025,4,2025-04-01,Overseas,United States,Lubricants,2868.1
+2025,4,2025-04-01,Overseas,China,Base Oil,9461.79
+2025,4,2025-04-01,Overseas,China,Lubricants,2361.51
+2025,4,2025-04-01,Overseas,Japan,Base Oil,5765.4
+2025,4,2025-04-01,Overseas,Japan,Lubricants,1822.39
+2025,4,2025-04-01,Overseas,India,Base Oil,7521.81
+2025,4,2025-04-01,Overseas,India,Lubricants,3155.89
+2025,4,2025-04-01,Overseas,Vietnam,Base Oil,3289.39
+2025,4,2025-04-01,Overseas,Vietnam,Lubricants,1334.1
+2025,4,2025-04-01,Overseas,Singapore,Base Oil,4935.75
+2025,4,2025-04-01,Overseas,Singapore,Lubricants,810.08
+2025,4,2025-04-01,Overseas,Germany,Base Oil,4106.14
+2025,4,2025-04-01,Overseas,Germany,Lubricants,1585.94
+2025,4,2025-04-01,Overseas,Netherlands,Base Oil,3623.79
+2025,4,2025-04-01,Overseas,Netherlands,Lubricants,793.48
+2025,4,2025-04-01,Overseas,United Arab Emirates,Base Oil,3543.12
+2025,4,2025-04-01,Overseas,United Arab Emirates,Lubricants,1194.24
+2025,5,2025-05-01,Domestic,South Korea,Base Oil,13022.82
+2025,5,2025-05-01,Domestic,South Korea,Lubricants,5269.63
+2025,5,2025-05-01,Overseas,United States,Base Oil,11981.8
+2025,5,2025-05-01,Overseas,United States,Lubricants,2973.37
+2025,5,2025-05-01,Overseas,China,Base Oil,9632.33
+2025,5,2025-05-01,Overseas,China,Lubricants,2482.43
+2025,5,2025-05-01,Overseas,Japan,Base Oil,5916.78
+2025,5,2025-05-01,Overseas,Japan,Lubricants,1965.58
+2025,5,2025-05-01,Overseas,India,Base Oil,8306.65
+2025,5,2025-05-01,Overseas,India,Lubricants,3194.21
+2025,5,2025-05-01,Overseas,Vietnam,Base Oil,3490.76
+2025,5,2025-05-01,Overseas,Vietnam,Lubricants,1373.27
+2025,5,2025-05-01,Overseas,Singapore,Base Oil,4842.59
+2025,5,2025-05-01,Overseas,Singapore,Lubricants,806.42
+2025,5,2025-05-01,Overseas,Germany,Base Oil,3949.87
+2025,5,2025-05-01,Overseas,Germany,Lubricants,1664.47
+2025,5,2025-05-01,Overseas,Netherlands,Base Oil,3851.07
+2025,5,2025-05-01,Overseas,Netherlands,Lubricants,827.03
+2025,5,2025-05-01,Overseas,United Arab Emirates,Base Oil,3464.28
+2025,5,2025-05-01,Overseas,United Arab Emirates,Lubricants,1208.48
+2025,6,2025-06-01,Domestic,South Korea,Base Oil,12800.97
+2025,6,2025-06-01,Domestic,South Korea,Lubricants,5087.59
+2025,6,2025-06-01,Overseas,United States,Base Oil,12647.92
+2025,6,2025-06-01,Overseas,United States,Lubricants,2976.15
+2025,6,2025-06-01,Overseas,China,Base Oil,9566.79
+2025,6,2025-06-01,Overseas,China,Lubricants,2598.35
+2025,6,2025-06-01,Overseas,Japan,Base Oil,5972.48
+2025,6,2025-06-01,Overseas,Japan,Lubricants,1902.45
+2025,6,2025-06-01,Overseas,India,Base Oil,7834.32
+2025,6,2025-06-01,Overseas,India,Lubricants,3294.74
+2025,6,2025-06-01,Overseas,Vietnam,Base Oil,3469.12
+2025,6,2025-06-01,Overseas,Vietnam,Lubricants,1399.75
+2025,6,2025-06-01,Overseas,Singapore,Base Oil,5203.13
+2025,6,2025-06-01,Overseas,Singapore,Lubricants,821.82
+2025,6,2025-06-01,Overseas,Germany,Base Oil,4254.36
+2025,6,2025-06-01,Overseas,Germany,Lubricants,1518.82
+2025,6,2025-06-01,Overseas,Netherlands,Base Oil,3728.07
+2025,6,2025-06-01,Overseas,Netherlands,Lubricants,825.92
+2025,6,2025-06-01,Overseas,United Arab Emirates,Base Oil,3741.34
+2025,6,2025-06-01,Overseas,United Arab Emirates,Lubricants,1306.22
+2025,7,2025-07-01,Domestic,South Korea,Base Oil,11698.48
+2025,7,2025-07-01,Domestic,South Korea,Lubricants,4846.25
+2025,7,2025-07-01,Overseas,United States,Base Oil,11687.17
+2025,7,2025-07-01,Overseas,United States,Lubricants,2793.48
+2025,7,2025-07-01,Overseas,China,Base Oil,8978.86
+2025,7,2025-07-01,Overseas,China,Lubricants,2426.18
+2025,7,2025-07-01,Overseas,Japan,Base Oil,5954.74
+2025,7,2025-07-01,Overseas,Japan,Lubricants,1782.18
+2025,7,2025-07-01,Overseas,India,Base Oil,7284.85
+2025,7,2025-07-01,Overseas,India,Lubricants,3044.09
+2025,7,2025-07-01,Overseas,Vietnam,Base Oil,3035.37
+2025,7,2025-07-01,Overseas,Vietnam,Lubricants,1340.35
+2025,7,2025-07-01,Overseas,Singapore,Base Oil,5077.28
+2025,7,2025-07-01,Overseas,Singapore,Lubricants,745.81
+2025,7,2025-07-01,Overseas,Germany,Base Oil,3728.48
+2025,7,2025-07-01,Overseas,Germany,Lubricants,1438.79
+2025,7,2025-07-01,Overseas,Netherlands,Base Oil,3526.91
+2025,7,2025-07-01,Overseas,Netherlands,Lubricants,786.85
+2025,7,2025-07-01,Overseas,United Arab Emirates,Base Oil,3344.96
+2025,7,2025-07-01,Overseas,United Arab Emirates,Lubricants,1194.64
+2025,8,2025-08-01,Domestic,South Korea,Base Oil,10675.71
+2025,8,2025-08-01,Domestic,South Korea,Lubricants,4817.85
+2025,8,2025-08-01,Overseas,United States,Base Oil,10861.54
+2025,8,2025-08-01,Overseas,United States,Lubricants,2585.79
+2025,8,2025-08-01,Overseas,China,Base Oil,8493.81
+2025,8,2025-08-01,Overseas,China,Lubricants,2308.43
+2025,8,2025-08-01,Overseas,Japan,Base Oil,5525.12
+2025,8,2025-08-01,Overseas,Japan,Lubricants,1786.5
+2025,8,2025-08-01,Overseas,India,Base Oil,6974.68
+2025,8,2025-08-01,Overseas,India,Lubricants,2752.01
+2025,8,2025-08-01,Overseas,Vietnam,Base Oil,2908.63
+2025,8,2025-08-01,Overseas,Vietnam,Lubricants,1241.82
+2025,8,2025-08-01,Overseas,Singapore,Base Oil,4411.24
+2025,8,2025-08-01,Overseas,Singapore,Lubricants,787.7
+2025,8,2025-08-01,Overseas,Germany,Base Oil,3753.6
+2025,8,2025-08-01,Overseas,Germany,Lubricants,1469.9
+2025,8,2025-08-01,Overseas,Netherlands,Base Oil,3320.67
+2025,8,2025-08-01,Overseas,Netherlands,Lubricants,730.39
+2025,8,2025-08-01,Overseas,United Arab Emirates,Base Oil,3440.26
+2025,8,2025-08-01,Overseas,United Arab Emirates,Lubricants,1091.2
+2025,9,2025-09-01,Domestic,South Korea,Base Oil,12408.06
+2025,9,2025-09-01,Domestic,South Korea,Lubricants,5463.56
+2025,9,2025-09-01,Overseas,United States,Base Oil,12418.28
+2025,9,2025-09-01,Overseas,United States,Lubricants,2935.69
+2025,9,2025-09-01,Overseas,China,Base Oil,9946.8
+2025,9,2025-09-01,Overseas,China,Lubricants,2361.11
+2025,9,2025-09-01,Overseas,Japan,Base Oil,6038.62
+2025,9,2025-09-01,Overseas,Japan,Lubricants,1875.39
+2025,9,2025-09-01,Overseas,India,Base Oil,8466.52
+2025,9,2025-09-01,Overseas,India,Lubricants,3292.3
+2025,9,2025-09-01,Overseas,Vietnam,Base Oil,3454.27
+2025,9,2025-09-01,Overseas,Vietnam,Lubricants,1335.48
+2025,9,2025-09-01,Overseas,Singapore,Base Oil,5194.3
+2025,9,2025-09-01,Overseas,Singapore,Lubricants,846.12
+2025,9,2025-09-01,Overseas,Germany,Base Oil,4274.75
+2025,9,2025-09-01,Overseas,Germany,Lubricants,1539.14
+2025,9,2025-09-01,Overseas,Netherlands,Base Oil,3671.72
+2025,9,2025-09-01,Overseas,Netherlands,Lubricants,820.5
+2025,9,2025-09-01,Overseas,United Arab Emirates,Base Oil,3863.77
+2025,9,2025-09-01,Overseas,United Arab Emirates,Lubricants,1276.99
+2025,10,2025-10-01,Domestic,South Korea,Base Oil,13441.81
+2025,10,2025-10-01,Domestic,South Korea,Lubricants,5059.63
+2025,10,2025-10-01,Overseas,United States,Base Oil,12166.22
+2025,10,2025-10-01,Overseas,United States,Lubricants,3034.01
+2025,10,2025-10-01,Overseas,China,Base Oil,9693.97
+2025,10,2025-10-01,Overseas,China,Lubricants,2450.72
+2025,10,2025-10-01,Overseas,Japan,Base Oil,6377.62
+2025,10,2025-10-01,Overseas,Japan,Lubricants,1988.89
+2025,10,2025-10-01,Overseas,India,Base Oil,8201.71
+2025,10,2025-10-01,Overseas,India,Lubricants,3420.9
+2025,10,2025-10-01,Overseas,Vietnam,Base Oil,3239.97
+2025,10,2025-10-01,Overseas,Vietnam,Lubricants,1387.54
+2025,10,2025-10-01,Overseas,Singapore,Base Oil,5401.04
+2025,10,2025-10-01,Overseas,Singapore,Lubricants,857.17
+2025,10,2025-10-01,Overseas,Germany,Base Oil,4190.13
+2025,10,2025-10-01,Overseas,Germany,Lubricants,1634.7
+2025,10,2025-10-01,Overseas,Netherlands,Base Oil,3833.43
+2025,10,2025-10-01,Overseas,Netherlands,Lubricants,867.25
+2025,10,2025-10-01,Overseas,United Arab Emirates,Base Oil,3765.87
+2025,10,2025-10-01,Overseas,United Arab Emirates,Lubricants,1325.59
+2025,11,2025-11-01,Domestic,South Korea,Base Oil,12372.38
+2025,11,2025-11-01,Domestic,South Korea,Lubricants,5797.36
+2025,11,2025-11-01,Overseas,United States,Base Oil,20740.83
+2025,11,2025-11-01,Overseas,United States,Lubricants,3139.93
+2025,11,2025-11-01,Overseas,China,Base Oil,9855.38
+2025,11,2025-11-01,Overseas,China,Lubricants,2648.71
+2025,11,2025-11-01,Overseas,Japan,Base Oil,6474.48
+2025,11,2025-11-01,Overseas,Japan,Lubricants,1993.73
+2025,11,2025-11-01,Overseas,India,Base Oil,8339.3
+2025,11,2025-11-01,Overseas,India,Lubricants,3182.73
+2025,11,2025-11-01,Overseas,Vietnam,Base Oil,3548.67
+2025,11,2025-11-01,Overseas,Vietnam,Lubricants,1446.11
+2025,11,2025-11-01,Overseas,Singapore,Base Oil,5358.37
+2025,11,2025-11-01,Overseas,Singapore,Lubricants,876.39
+2025,11,2025-11-01,Overseas,Germany,Base Oil,4242.58
+2025,11,2025-11-01,Overseas,Germany,Lubricants,1710.29
+2025,11,2025-11-01,Overseas,Netherlands,Base Oil,3836.59
+2025,11,2025-11-01,Overseas,Netherlands,Lubricants,869.72
+2025,11,2025-11-01,Overseas,United Arab Emirates,Base Oil,3875.29
+2025,11,2025-11-01,Overseas,United Arab Emirates,Lubricants,1270.98
+2025,12,2025-12-01,Domestic,South Korea,Base Oil,11789.89
+2025,12,2025-12-01,Domestic,South Korea,Lubricants,4977.43
+2025,12,2025-12-01,Overseas,United States,Base Oil,11484.97
+2025,12,2025-12-01,Overseas,United States,Lubricants,2835.79
+2025,12,2025-12-01,Overseas,China,Base Oil,9039.46
+2025,12,2025-12-01,Overseas,China,Lubricants,2448.24
+2025,12,2025-12-01,Overseas,Japan,Base Oil,5790.19
+2025,12,2025-12-01,Overseas,Japan,Lubricants,1705.3
+2025,12,2025-12-01,Overseas,India,Base Oil,7901.11
+2025,12,2025-12-01,Overseas,India,Lubricants,3018.4
+2025,12,2025-12-01,Overseas,Vietnam,Base Oil,3246.14
+2025,12,2025-12-01,Overseas,Vietnam,Lubricants,1296.26
+2025,12,2025-12-01,Overseas,Singapore,Base Oil,5108.8
+2025,12,2025-12-01,Overseas,Singapore,Lubricants,796.5
+2025,12,2025-12-01,Overseas,Germany,Base Oil,4113.48
+2025,12,2025-12-01,Overseas,Germany,Lubricants,1586.43
+2025,12,2025-12-01,Overseas,Netherlands,Base Oil,3613.88
+2025,12,2025-12-01,Overseas,Netherlands,Lubricants,815.47
+2025,12,2025-12-01,Overseas,United Arab Emirates,Base Oil,3649.97
+2025,12,2025-12-01,Overseas,United Arab Emirates,Lubricants,1181.06
+2026,1,2026-01-01,Domestic,South Korea,Base Oil,11352.45
+2026,1,2026-01-01,Domestic,South Korea,Lubricants,4678.86
+2026,1,2026-01-01,Overseas,United States,Base Oil,11945.36
+2026,1,2026-01-01,Overseas,United States,Lubricants,2688.5
+2026,1,2026-01-01,Overseas,China,Base Oil,8380.98
+2026,1,2026-01-01,Overseas,China,Lubricants,2161.69
+2026,1,2026-01-01,Overseas,Japan,Base Oil,4937.07
+2026,1,2026-01-01,Overseas,Japan,Lubricants,1601.98
+2026,1,2026-01-01,Overseas,India,Base Oil,8341.29
+2026,1,2026-01-01,Overseas,India,Lubricants,3129.37
+2026,1,2026-01-01,Overseas,Vietnam,Base Oil,3358.38
+2026,1,2026-01-01,Overseas,Vietnam,Lubricants,1418.75
+2026,1,2026-01-01,Overseas,Singapore,Base Oil,4706.48
+2026,1,2026-01-01,Overseas,Singapore,Lubricants,771.78
+2026,1,2026-01-01,Overseas,Germany,Base Oil,3927.26
+2026,1,2026-01-01,Overseas,Germany,Lubricants,1450.46
+2026,1,2026-01-01,Overseas,Netherlands,Base Oil,3511.7
+2026,1,2026-01-01,Overseas,Netherlands,Lubricants,745.49
+2026,1,2026-01-01,Overseas,United Arab Emirates,Base Oil,3635.14
+2026,1,2026-01-01,Overseas,United Arab Emirates,Lubricants,1132.9
+2026,2,2026-02-01,Domestic,South Korea,Base Oil,10843.39
+2026,2,2026-02-01,Domestic,South Korea,Lubricants,4172.49
+2026,2,2026-02-01,Overseas,United States,Base Oil,10845.06
+2026,2,2026-02-01,Overseas,United States,Lubricants,2547.54
+2026,2,2026-02-01,Overseas,China,Base Oil,7189.26
+2026,2,2026-02-01,Overseas,China,Lubricants,1911.39
+2026,2,2026-02-01,Overseas,Japan,Base Oil,4986.52
+2026,2,2026-02-01,Overseas,Japan,Lubricants,1674.51
+2026,2,2026-02-01,Overseas,India,Base Oil,7486.65
+2026,2,2026-02-01,Overseas,India,Lubricants,3106.2
+2026,2,2026-02-01,Overseas,Vietnam,Base Oil,3073.06
+2026,2,2026-02-01,Overseas,Vietnam,Lubricants,1265.59
+2026,2,2026-02-01,Overseas,Singapore,Base Oil,4683.73
+2026,2,2026-02-01,Overseas,Singapore,Lubricants,703.17
+2026,2,2026-02-01,Overseas,Germany,Base Oil,3648.25
+2026,2,2026-02-01,Overseas,Germany,Lubricants,1392.83
+2026,2,2026-02-01,Overseas,Netherlands,Base Oil,3423.39
+2026,2,2026-02-01,Overseas,Netherlands,Lubricants,652.67
+2026,2,2026-02-01,Overseas,United Arab Emirates,Base Oil,3468.82
+2026,2,2026-02-01,Overseas,United Arab Emirates,Lubricants,1120.65
+2026,3,2026-03-01,Domestic,South Korea,Base Oil,12935.51
+2026,3,2026-03-01,Domestic,South Korea,Lubricants,5533.66
+2026,3,2026-03-01,Overseas,United States,Base Oil,13028.25
+2026,3,2026-03-01,Overseas,United States,Lubricants,3209.99
+2026,3,2026-03-01,Overseas,China,Base Oil,8604.83
+2026,3,2026-03-01,Overseas,China,Lubricants,2471.0
+2026,3,2026-03-01,Overseas,Japan,Base Oil,5900.54
+2026,3,2026-03-01,Overseas,Japan,Lubricants,1907.23
+2026,3,2026-03-01,Overseas,India,Base Oil,9565.53
+2026,3,2026-03-01,Overseas,India,Lubricants,3727.75
+2026,3,2026-03-01,Overseas,Vietnam,Base Oil,3629.16
+2026,3,2026-03-01,Overseas,Vietnam,Lubricants,1503.11
+2026,3,2026-03-01,Overseas,Singapore,Base Oil,5270.76
+2026,3,2026-03-01,Overseas,Singapore,Lubricants,881.79
+2026,3,2026-03-01,Overseas,Germany,Base Oil,4000.1
+2026,3,2026-03-01,Overseas,Germany,Lubricants,1691.75
+2026,3,2026-03-01,Overseas,Netherlands,Base Oil,3633.63
+2026,3,2026-03-01,Overseas,Netherlands,Lubricants,837.3
+2026,3,2026-03-01,Overseas,United Arab Emirates,Base Oil,4073.59
+2026,3,2026-03-01,Overseas,United Arab Emirates,Lubricants,1351.78
+2026,4,2026-04-01,Domestic,South Korea,Base Oil,12049.1
+2026,4,2026-04-01,Domestic,South Korea,Lubricants,5194.54
+2026,4,2026-04-01,Overseas,United States,Base Oil,13009.34
+2026,4,2026-04-01,Overseas,United States,Lubricants,3213.07
+2026,4,2026-04-01,Overseas,China,Base Oil,9192.6
+2026,4,2026-04-01,Overseas,China,Lubricants,2428.89
+2026,4,2026-04-01,Overseas,Japan,Base Oil,5872.48
+2026,4,2026-04-01,Overseas,Japan,Lubricants,1925.67
+2026,4,2026-04-01,Overseas,India,Base Oil,8669.02
+2026,4,2026-04-01,Overseas,India,Lubricants,3581.33
+2026,4,2026-04-01,Overseas,Vietnam,Base Oil,3788.09
+2026,4,2026-04-01,Overseas,Vietnam,Lubricants,1571.89
+2026,4,2026-04-01,Overseas,Singapore,Base Oil,5364.67
+2026,4,2026-04-01,Overseas,Singapore,Lubricants,837.23
+2026,4,2026-04-01,Overseas,Germany,Base Oil,4028.87
+2026,4,2026-04-01,Overseas,Germany,Lubricants,1581.65
+2026,4,2026-04-01,Overseas,Netherlands,Base Oil,3980.85
+2026,4,2026-04-01,Overseas,Netherlands,Lubricants,864.57
+2026,4,2026-04-01,Overseas,United Arab Emirates,Base Oil,3799.49
+2026,4,2026-04-01,Overseas,United Arab Emirates,Lubricants,1310.36
+2026,5,2026-05-01,Domestic,South Korea,Base Oil,12979.66
+2026,5,2026-05-01,Domestic,South Korea,Lubricants,5675.57
+2026,5,2026-05-01,Overseas,United States,Base Oil,12966.12
+2026,5,2026-05-01,Overseas,United States,Lubricants,3129.9
+2026,5,2026-05-01,Overseas,China,Base Oil,9401.4
+2026,5,2026-05-01,Overseas,China,Lubricants,2543.4
+2026,5,2026-05-01,Overseas,Japan,Base Oil,5904.67
+2026,5,2026-05-01,Overseas,Japan,Lubricants,1918.26
+2026,5,2026-05-01,Overseas,India,Base Oil,9693.92
+2026,5,2026-05-01,Overseas,India,Lubricants,3723.08
+2026,5,2026-05-01,Overseas,Vietnam,Base Oil,3744.84
+2026,5,2026-05-01,Overseas,Vietnam,Lubricants,1629.13
+2026,5,2026-05-01,Overseas,Singapore,Base Oil,5453.8
+2026,5,2026-05-01,Overseas,Singapore,Lubricants,899.22
+2026,5,2026-05-01,Overseas,Germany,Base Oil,4072.9
+2026,5,2026-05-01,Overseas,Germany,Lubricants,1720.11
+2026,5,2026-05-01,Overseas,Netherlands,Base Oil,4056.56
+2026,5,2026-05-01,Overseas,Netherlands,Lubricants,886.29
+2026,5,2026-05-01,Overseas,United Arab Emirates,Base Oil,4172.04
+2026,5,2026-05-01,Overseas,United Arab Emirates,Lubricants,1357.19
+2026,6,2026-06-01,Domestic,South Korea,Base Oil,13901.11
+2026,6,2026-06-01,Domestic,South Korea,Lubricants,5733.02
+2026,6,2026-06-01,Overseas,United States,Base Oil,13602.11
+2026,6,2026-06-01,Overseas,United States,Lubricants,3232.79
+2026,6,2026-06-01,Overseas,China,Base Oil,9337.71
+2026,6,2026-06-01,Overseas,China,Lubricants,2665.78
+2026,6,2026-06-01,Overseas,Japan,Base Oil,6150.43
+2026,6,2026-06-01,Overseas,Japan,Lubricants,2018.39
+2026,6,2026-06-01,Overseas,India,Base Oil,9632.69
+2026,6,2026-06-01,Overseas,India,Lubricants,3769.01
+2026,6,2026-06-01,Overseas,Vietnam,Base Oil,3831.58
+2026,6,2026-06-01,Overseas,Vietnam,Lubricants,1680.97
+2026,6,2026-06-01,Overseas,Singapore,Base Oil,5443.74
+2026,6,2026-06-01,Overseas,Singapore,Lubricants,892.45
+2026,6,2026-06-01,Overseas,Germany,Base Oil,4380.26
+2026,6,2026-06-01,Overseas,Germany,Lubricants,1673.3
+2026,6,2026-06-01,Overseas,Netherlands,Base Oil,4201.68
+2026,6,2026-06-01,Overseas,Netherlands,Lubricants,859.69
+2026,6,2026-06-01,Overseas,United Arab Emirates,Base Oil,4231.33
+2026,6,2026-06-01,Overseas,United Arab Emirates,Lubricants,1436.21
+2026,7,2026-07-01,Domestic,South Korea,Base Oil,12014.09
+2026,7,2026-07-01,Domestic,South Korea,Lubricants,5069.83
+2026,7,2026-07-01,Overseas,United States,Base Oil,12524.35
+2026,7,2026-07-01,Overseas,United States,Lubricants,3026.16
+2026,7,2026-07-01,Overseas,China,Base Oil,8379.41
+2026,7,2026-07-01,Overseas,China,Lubricants,2275.31
+2026,7,2026-07-01,Overseas,Japan,Base Oil,5478.21
+2026,7,2026-07-01,Overseas,Japan,Lubricants,1713.84
+2026,7,2026-07-01,Overseas,India,Base Oil,8995.55
+2026,7,2026-07-01,Overseas,India,Lubricants,3432.93
+2026,7,2026-07-01,Overseas,Vietnam,Base Oil,3443.69
+2026,7,2026-07-01,Overseas,Vietnam,Lubricants,1490.03
+2026,7,2026-07-01,Overseas,Singapore,Base Oil,4846.45
+2026,7,2026-07-01,Overseas,Singapore,Lubricants,812.52
+2026,7,2026-07-01,Overseas,Germany,Base Oil,3905.66
+2026,7,2026-07-01,Overseas,Germany,Lubricants,1519.6
+2026,7,2026-07-01,Overseas,Netherlands,Base Oil,3678.25
+2026,7,2026-07-01,Overseas,Netherlands,Lubricants,782.21
+2026,7,2026-07-01,Overseas,United Arab Emirates,Base Oil,3849.01
+2026,7,2026-07-01,Overseas,United Arab Emirates,Lubricants,1351.38
+2026,8,2026-08-01,Domestic,South Korea,Base Oil,12026.95
+2026,8,2026-08-01,Domestic,South Korea,Lubricants,4934.78
+2026,8,2026-08-01,Overseas,United States,Base Oil,11616.78
+2026,8,2026-08-01,Overseas,United States,Lubricants,2811.75
+2026,8,2026-08-01,Overseas,China,Base Oil,8257.22
+2026,8,2026-08-01,Overseas,China,Lubricants,2192.87
+2026,8,2026-08-01,Overseas,Japan,Base Oil,5478.6
+2026,8,2026-08-01,Overseas,Japan,Lubricants,1659.75
+2026,8,2026-08-01,Overseas,India,Base Oil,8940.08
+2026,8,2026-08-01,Overseas,India,Lubricants,3270.43
+2026,8,2026-08-01,Overseas,Vietnam,Base Oil,3396.47
+2026,8,2026-08-01,Overseas,Vietnam,Lubricants,1450.75
+2026,8,2026-08-01,Overseas,Singapore,Base Oil,4781.46
+2026,8,2026-08-01,Overseas,Singapore,Lubricants,794.14
+2026,8,2026-08-01,Overseas,Germany,Base Oil,3711.48
+2026,8,2026-08-01,Overseas,Germany,Lubricants,1476.71
+2026,8,2026-08-01,Overseas,Netherlands,Base Oil,3363.09
+2026,8,2026-08-01,Overseas,Netherlands,Lubricants,797.23
+2026,8,2026-08-01,Overseas,United Arab Emirates,Base Oil,3557.44
+2026,8,2026-08-01,Overseas,United Arab Emirates,Lubricants,1211.91
+2026,9,2026-09-01,Domestic,South Korea,Base Oil,13194.49
+2026,9,2026-09-01,Domestic,South Korea,Lubricants,5503.75
+2026,9,2026-09-01,Overseas,United States,Base Oil,13407.27
+2026,9,2026-09-01,Overseas,United States,Lubricants,3238.62
+2026,9,2026-09-01,Overseas,China,Base Oil,9264.48
+2026,9,2026-09-01,Overseas,China,Lubricants,2423.26
+2026,9,2026-09-01,Overseas,Japan,Base Oil,5951.32
+2026,9,2026-09-01,Overseas,Japan,Lubricants,1978.26
+2026,9,2026-09-01,Overseas,India,Base Oil,9472.79
+2026,9,2026-09-01,Overseas,India,Lubricants,5716.78
+2026,9,2026-09-01,Overseas,Vietnam,Base Oil,3645.87
+2026,9,2026-09-01,Overseas,Vietnam,Lubricants,1529.0
+2026,9,2026-09-01,Overseas,Singapore,Base Oil,5151.23
+2026,9,2026-09-01,Overseas,Singapore,Lubricants,847.82
+2026,9,2026-09-01,Overseas,Germany,Base Oil,4238.46
+2026,9,2026-09-01,Overseas,Germany,Lubricants,1631.75
+2026,9,2026-09-01,Overseas,Netherlands,Base Oil,3947.7
+2026,9,2026-09-01,Overseas,Netherlands,Lubricants,882.34
+2026,9,2026-09-01,Overseas,United Arab Emirates,Base Oil,4178.3
+2026,9,2026-09-01,Overseas,United Arab Emirates,Lubricants,1363.38
+2026,10,2026-10-01,Domestic,South Korea,Base Oil,13488.96
+2026,10,2026-10-01,Domestic,South Korea,Lubricants,5413.22
+2026,10,2026-10-01,Overseas,United States,Base Oil,13054.54
+2026,10,2026-10-01,Overseas,United States,Lubricants,3297.57
+2026,10,2026-10-01,Overseas,China,Base Oil,9075.57
+2026,10,2026-10-01,Overseas,China,Lubricants,2486.74
+2026,10,2026-10-01,Overseas,Japan,Base Oil,6193.86
+2026,10,2026-10-01,Overseas,Japan,Lubricants,1939.24
+2026,10,2026-10-01,Overseas,India,Base Oil,9549.94
+2026,10,2026-10-01,Overseas,India,Lubricants,3949.53
+2026,10,2026-10-01,Overseas,Vietnam,Base Oil,3907.99
+2026,10,2026-10-01,Overseas,Vietnam,Lubricants,1680.83
+2026,10,2026-10-01,Overseas,Singapore,Base Oil,5541.67
+2026,10,2026-10-01,Overseas,Singapore,Lubricants,877.73
+2026,10,2026-10-01,Overseas,Germany,Base Oil,4519.11
+2026,10,2026-10-01,Overseas,Germany,Lubricants,1767.47
+2026,10,2026-10-01,Overseas,Netherlands,Base Oil,3972.82
+2026,10,2026-10-01,Overseas,Netherlands,Lubricants,900.82
+2026,10,2026-10-01,Overseas,United Arab Emirates,Base Oil,4084.79
+2026,10,2026-10-01,Overseas,United Arab Emirates,Lubricants,1327.58
+2026,11,2026-11-01,Domestic,South Korea,Base Oil,13207.96
+2026,11,2026-11-01,Domestic,South Korea,Lubricants,5764.66
+2026,11,2026-11-01,Overseas,United States,Base Oil,13509.7
+2026,11,2026-11-01,Overseas,United States,Lubricants,3237.29
+2026,11,2026-11-01,Overseas,China,Base Oil,9420.22
+2026,11,2026-11-01,Overseas,China,Lubricants,2674.41
+2026,11,2026-11-01,Overseas,Japan,Base Oil,6087.88
+2026,11,2026-11-01,Overseas,Japan,Lubricants,2088.42
+2026,11,2026-11-01,Overseas,India,Base Oil,9170.03
+2026,11,2026-11-01,Overseas,India,Lubricants,4167.75
+2026,11,2026-11-01,Overseas,Vietnam,Base Oil,3882.32
+2026,11,2026-11-01,Overseas,Vietnam,Lubricants,1626.53
+2026,11,2026-11-01,Overseas,Singapore,Base Oil,5878.54
+2026,11,2026-11-01,Overseas,Singapore,Lubricants,936.64
+2026,11,2026-11-01,Overseas,Germany,Base Oil,4637.79
+2026,11,2026-11-01,Overseas,Germany,Lubricants,1835.56
+2026,11,2026-11-01,Overseas,Netherlands,Base Oil,4248.36
+2026,11,2026-11-01,Overseas,Netherlands,Lubricants,915.7
+2026,11,2026-11-01,Overseas,United Arab Emirates,Base Oil,4341.24
+2026,11,2026-11-01,Overseas,United Arab Emirates,Lubricants,1485.35
+2026,12,2026-12-01,Domestic,South Korea,Base Oil,12363.27
+2026,12,2026-12-01,Domestic,South Korea,Lubricants,5277.83
+2026,12,2026-12-01,Overseas,United States,Base Oil,12194.16
+2026,12,2026-12-01,Overseas,United States,Lubricants,3091.93
+2026,12,2026-12-01,Overseas,China,Base Oil,8950.53
+2026,12,2026-12-01,Overseas,China,Lubricants,2410.17
+2026,12,2026-12-01,Overseas,Japan,Base Oil,5956.57
+2026,12,2026-12-01,Overseas,Japan,Lubricants,1866.25
+2026,12,2026-12-01,Overseas,India,Base Oil,9074.35
+2026,12,2026-12-01,Overseas,India,Lubricants,3735.05
+2026,12,2026-12-01,Overseas,Vietnam,Base Oil,3894.83
+2026,12,2026-12-01,Overseas,Vietnam,Lubricants,1482.21
+2026,12,2026-12-01,Overseas,Singapore,Base Oil,5605.65
+2026,12,2026-12-01,Overseas,Singapore,Lubricants,820.5
+2026,12,2026-12-01,Overseas,Germany,Base Oil,4124.14
+2026,12,2026-12-01,Overseas,Germany,Lubricants,1668.64
+2026,12,2026-12-01,Overseas,Netherlands,Base Oil,3965.35
+2026,12,2026-12-01,Overseas,Netherlands,Lubricants,842.93
+2026,12,2026-12-01,Overseas,United Arab Emirates,Base Oil,3996.73
+2026,12,2026-12-01,Overseas,United Arab Emirates,Lubricants,1416.81

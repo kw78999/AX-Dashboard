@@ -1,0 +1,198 @@
+import json
+from io import BytesIO
+from types import SimpleNamespace
+from unittest.mock import MagicMock, Mock
+
+import pytest
+from docx import Document
+from httpx import Request, Response
+from openai import OpenAIError, RateLimitError
+
+from scripts import check_openai
+from src.agent import EXAMPLES, ask, run_example
+from src.analytics import Analytics, Scope
+from src.llm_client import api_error_message, configured_client
+from src.report import HEADINGS, generate_report
+from src.tools import definitions, execute
+
+
+def reply(content=None, calls=None):
+    return SimpleNamespace(
+        choices=[SimpleNamespace(message=SimpleNamespace(content=content, tool_calls=calls))]
+    )
+
+
+def call(name, arguments):
+    function = SimpleNamespace(name=name, arguments=arguments)
+    return Mock(
+        id="call_1",
+        function=function,
+        model_dump=Mock(
+            return_value={
+                "id": "call_1",
+                "type": "function",
+                "function": {"name": name, "arguments": arguments},
+            }
+        ),
+    )
+
+
+@pytest.mark.parametrize(
+    ("name", "args"),
+    [
+        ("unregistered", {}),
+        ("rank_countries", {"query": "select 1"}),
+        ("rank_countries", {"countries": ["Atlantis"]}),
+        ("rank_countries", {"start": "2026-13"}),
+        ("rank_countries", {"start": "2027-01", "end": "2026-01"}),
+        ("rank_countries", {"years": [2027]}),
+        ("rank_countries", {"limit": True}),
+        ("rank_countries", {"limit": 999}),
+        ("rank_countries", {"countries": "India"}),
+        ("rank_countries", {"markets": ["Antarctica"]}),
+        ("rank_countries", {"years": [2]}),
+        ("rank_countries", []),
+    ],
+)
+def test_invalid_tool_calls(demo, scope, name, args):
+    assert execute(name, args, demo, scope).error
+
+
+def test_tool_outputs_grounded(demo, scope):
+    assert len(definitions()) == 9
+    for entry in definitions():
+        name = entry["function"]["name"]
+        trace = execute(name, {}, demo, scope)
+        assert not trace.error
+        assert trace.result["observations"] == 1200
+        json.dumps(trace.payload(), allow_nan=False)
+    for chart in ("trend", "country_rank", "country_yoy", "anomalies"):
+        trace = execute("generate_chart", {"chart": chart}, demo, scope)
+        assert trace.figure is not None
+    total = execute("get_sales_summary", {}, demo, scope).result["total_ton"]
+    assert total == pytest.approx(demo["sales_volume_ton"].sum())
+    limited = execute("rank_countries", {"limit": 1}, demo, scope)
+    assert limited.result["truncated"] is True
+    assert len(limited.result["rows"]) == 1
+    assert (
+        execute(
+            "rank_countries", {"start": "2026-01"}, demo, Scope("2022-01", "2026-12", years=(2022,))
+        ).scope.years
+        == ()
+    )
+
+
+def test_live_tool_flow_is_mocked_and_uses_actual_data(demo, scope):
+    client = Mock()
+    client.chat.completions.create.side_effect = [
+        reply(calls=[call("rank_countries", '{"limit":1,"start":"2026-01"}')]),
+        reply("계산 결과를 확인하세요."),
+    ]
+    answer = ask("2026년 순위", demo, scope, client, "test")
+    assert answer.mode == "OpenAI"
+    assert len(answer.traces) == 1
+    last = client.chat.completions.create.call_args.kwargs
+    assert last["store"] is False
+    payload = json.loads(last["messages"][-1]["content"])
+    assert payload["scope"]["start"] == "2026-01"
+    actual = demo[demo["year"].eq(2026)].groupby("country")["sales_volume_ton"].sum().idxmax()
+    assert payload["rows"][0]["country"] == actual
+
+
+def test_agent_missing_api_error_unverified_and_examples(demo, scope, monkeypatch):
+    monkeypatch.delenv("OPENAI_API_KEY", raising=False)
+    assert configured_client()[0] is None
+    assert configured_client({"OPENAI_API_KEY": "sk-test", "OPENAI_MODEL": "mock"})[1] == "mock"
+    assert ask("판매량", demo, scope, None, "").mode == "API 미설정"
+    assert ask("", demo, scope, None, "").mode == "입력 확인"
+    client = Mock()
+    client.chat.completions.create.side_effect = OpenAIError("fake")
+    assert ask("판매량", demo, scope, client, "mock").mode == "API 오류"
+    client.chat.completions.create.side_effect = [
+        reply(calls=[call("rank_countries", "malformed-json")]),
+        reply("imaginary sales"),
+    ]
+    answer = ask("판매량", demo, scope, client, "mock")
+    assert answer.traces[0].error
+    assert "imaginary sales" not in answer.text
+    assert answer.mode == "분석 결과 없음"
+    for index in range(len(EXAMPLES)):
+        demo_answer = run_example(index, demo, scope)
+        assert demo_answer.traces and all(not trace.error for trace in demo_answer.traces)
+
+
+def test_connection_check_stops_without_credentials(tmp_path, monkeypatch, capsys):
+    monkeypatch.delenv("OPENAI_API_KEY", raising=False)
+    monkeypatch.setattr(check_openai, "SECRETS", tmp_path / "secrets.toml")
+    ask = Mock()
+    monkeypatch.setattr(check_openai, "ask", ask)
+    assert check_openai.main() == 1
+    assert "OPENAI_API_KEY" in capsys.readouterr().out
+    ask.assert_not_called()
+
+
+def test_connection_check_verifies_a_real_calculation_using_mocked_api(tmp_path, monkeypatch, capsys):
+    secret_file = tmp_path / "secrets.toml"
+    secret_file.write_text('OPENAI_API_KEY = "mock-secret"\n', encoding="utf-8")
+    monkeypatch.setattr(check_openai, "SECRETS", secret_file)
+    client = MagicMock()
+    client.chat.completions.create.side_effect = [
+        reply(calls=[call("rank_countries", '{"limit":1}')]),
+        reply("계산 결과를 확인하세요."),
+    ]
+    configure = Mock(return_value=(client, "mock-model"))
+    monkeypatch.setattr(check_openai, "configured_client", configure)
+    assert check_openai.main() == 0
+    output = capsys.readouterr().out
+    assert "rank_countries" in output
+    assert "mock-secret" not in output
+
+
+def test_rate_limit_message_distinguishes_billing_from_temporary_limits():
+    response = Response(429, request=Request("POST", "https://api.openai.com/v1/chat/completions"))
+    billing = RateLimitError(
+        "Check the balance.", response=response, body={"code": "credit_balance_exhausted"}
+    )
+    billing_message = RateLimitError(
+        "Check your billing balance.", response=response, body={"code": None}
+    )
+    temporary = RateLimitError(
+        "Request rate exceeded.", response=response, body={"code": "rate_limit_exceeded"}
+    )
+    assert "결제 상태" in api_error_message(billing)
+    assert "결제 상태" in api_error_message(billing_message)
+    assert "잠시 후" in api_error_message(temporary)
+
+
+@pytest.mark.parametrize("language", ["ko", "en"])
+def test_report_numeric_consistency_markdown_and_word(demo, language):
+    engine = Analytics(demo, Scope("2026-01", "2026-12"))
+    report = generate_report(engine, language, "Demo")
+    md = report.markdown()
+    paragraphs = "\n".join(p.text for p in Document(BytesIO(report.word())).paragraphs)
+    for index, heading in enumerate(HEADINGS[language], 1):
+        assert f"{index}. {heading}" in md and f"{index}. {heading}" in paragraphs
+    for key in ("total_ton", "domestic_ton", "overseas_ton", "base_oil_ton", "lubricants_ton"):
+        value = f"{engine.kpis()[key]:,.1f}"
+        assert value in md and value in paragraphs
+    assert report.mode in md and report.mode in paragraphs
+
+
+def test_report_api_output_and_fallback(demo, scope):
+    engine = Analytics(demo, scope)
+    client = Mock()
+    client.chat.completions.create.return_value = reply(
+        '{"insight":"Sales mix informs planning.","follow_up":"Review shipment timing."}'
+    )
+    report = generate_report(engine, "en", "Demo", client, "mock")
+    assert report.mode == "AI-assisted analysis"
+    assert "Sales mix informs planning." in report.markdown()
+    assert f"{engine.kpis()['total_ton']:,.1f}" in report.markdown()
+    client.chat.completions.create.return_value = reply(
+        '{"insight":"We sold 100 units.","follow_up":"Review shipment timing."}'
+    )
+    assert generate_report(engine, "en", "Demo", client, "mock").api_error
+    client.chat.completions.create.side_effect = OpenAIError("fake")
+    fallback = generate_report(engine, "en", "Demo", client, "mock")
+    assert fallback.api_error and fallback.mode == "Rules-based analysis"
+    assert generate_report(Analytics(demo.head(0), scope), "en", "Demo").mode == "Rules-based analysis"

@@ -1,0 +1,26 @@
+﻿year,month,date,market,country,product,sales_volume_ton
+2022,1,2022-01-01,Domestic,South Korea,Base Oil,
+2022,1,2022-02-30,Domestic,South Korea,Lubricants,3935.18
+2022,1,2022-01-01,Overseas,United States,Base Oil,-100
+2022,1,2022-01-01,Overseas,United States,Lubricants,invalid
+2022,1,2022-01-01,Overseas,China,Base Oil,9473.54
+2022,1,2022-01-01,Overseas,China,Lubricants,2286.04
+2022,1,2022-01-01,Overseas,Japan,Base Oil,5315.67
+2022,1,2022-01-01,Overseas,Japan,Lubricants,1568.3
+2022,1,2022-01-01,Overseas,India,Base Oil,4781.87
+2022,1,2022-01-01,Overseas,India,Lubricants,1392.15
+2022,1,2022-01-01,Overseas,Vietnam,Base Oil,2141.79
+2022,1,2022-01-01,Overseas,Vietnam,Lubricants,757.88
+2022,1,2022-01-01,Overseas,Singapore,Base Oil,3904.98
+2022,1,2022-01-01,Overseas,Singapore,Lubricants,601.85
+2022,1,2022-01-01,Overseas,Germany,Base Oil,3292.91
+2022,1,2022-01-01,Overseas,Germany,Lubricants,1096.49
+2022,1,2022-01-01,Overseas,Netherlands,Base Oil,2784.79
+2022,1,2022-01-01,Overseas,Netherlands,Lubricants,596.12
+2022,1,2022-01-01,Overseas,United Arab Emirates,Base Oil,2492.07
+2022,1,2022-01-01,Overseas,United Arab Emirates,Lubricants,755.89
+2022,2,2022-02-01,Domestic,South Korea,Base Oil,9596.31
+2022,2,2022-02-01,Domestic,South Korea,Lubricants,3763.25
+2022,2,2022-02-01,Overseas,United States,Base Oil,7858.37
+2022,2,2022-02-01,Overseas,United States,Lubricants,1750.4
+2022,1,2022-01-01,Overseas,China,Base Oil,9473.54
