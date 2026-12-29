@@ -45,7 +45,7 @@ def search_public_context(client: OpenAI, model: str, question: str) -> WebResea
         tools=[{"type": "web_search", "search_context_size": "medium"}],
         tool_choice="required",
         max_tool_calls=3,
-        max_output_tokens=2000,
+        max_output_tokens=4000,
         store=False,
     )
     if not any(

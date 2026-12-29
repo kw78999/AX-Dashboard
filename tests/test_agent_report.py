@@ -155,6 +155,7 @@ def test_opt_in_search_cites_public_sources_and_isolates_sales_context(demo, sco
     assert search.call_args.kwargs["model"] == "gpt-5.4-mini"
     assert search.call_args.kwargs["input"] == question
     assert search.call_args.kwargs["tool_choice"] == "required"
+    assert search.call_args.kwargs["max_output_tokens"] == 4000
     assert answer.web_research.sources == (url,)
     assert f"[1](<{url}>)" in answer.text
     assert len(answer.traces) == 1 and not answer.traces[0].error
