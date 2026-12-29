@@ -2,8 +2,6 @@
 
 기유와 윤활유의 월별 판매 기록에서 국내·해외 실적과 국가별 변화를 비교하고, 분석 근거를 첨부한 자연어 답변과 경영 보고서를 만드는 Streamlit 포트폴리오입니다. 반복 집계와 보고서 작성을 자동화해 담당자가 판매량 변화의 원인을 조사하는 데 시간을 쓸 수 있도록 설계했습니다.
 
-이 프로젝트는 SK엔무브의 기유·윤활유 사업을 주제로 한 독립 포트폴리오입니다. 앱의 로고와 브랜드 색상은 SK엔무브 CI를 참고했습니다. [SK엔무브 공식 CI](https://www.skenmove.com/company/ci)
-
 ## 주요 기능
 
 | 화면 | 기능 |
@@ -144,35 +142,3 @@ python -m pytest --cov --cov-report=term-missing --cov-fail-under=80
 ```
 
 GitHub Actions는 Push와 Pull Request마다 Python 3.12에서 위 검사를 실행합니다. OpenAI API 응답과 오류는 Mock으로 검증하므로 테스트 실행에 API 키가 필요하지 않습니다.
-
-## Streamlit Community Cloud 배포
-
-1. GitHub에 저장소를 만들고 로그인합니다. 소스와 `data/` 파일을 올리고 `.streamlit/secrets.toml`과 가상 환경 폴더가 제외되었는지 확인합니다.
-2. Community Cloud에 로그인하고 해당 GitHub 저장소에 접근 권한을 부여합니다. **Create app**에서 저장소, 브랜치, 진입 파일 `app.py`를 지정합니다.
-3. **Advanced settings**에서 Python **3.12**를 선택합니다. OpenAI 기능을 시연할 경우에만 **Secrets**에 실제 설정 값을 입력합니다.
-4. 배포가 완료되면 공개 범위를 확인하고 생성된 `streamlit.app` 주소를 아이패드 Safari에서 엽니다.
-
-[Community Cloud 배포 안내](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) · [Secrets 설정 안내](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/secrets-management)
-
-## 아이패드 시연
-
-Safari에서 가로 모드로 대시보드와 필터를 함께 보고, 세로 모드에서는 사이드바를 접어 그래프를 위에서 아래로 탐색합니다. AI Analyst의 **빠른 분석**에서 자주 쓰는 분석을 실행할 수 있습니다. 보고서는 Safari 다운로드 목록 또는 파일 앱에서 엽니다.
-
-| 시간 | 시연 |
-| --- | --- |
-| 0:00–0:40 | 합성 데이터 출처와 월별 판매 추이 소개. 2026년 필터로 YoY 확인 |
-| 0:40–1:10 | Data Management에서 오류 검증용 CSV를 열어 오류와 적용 전 확인 절차 설명 |
-| 1:10–2:05 | AI Analyst에서 인도 윤활유 질문 실행. 기간·인자·그래프 확인 |
-| 2:05–2:45 | 보고서 생성 후 Word 다운로드. 생성 방식과 검토 가설 확인 |
-| 2:45–3:00 | 아키텍처에서 계산 엔진, AI 해석, 품질 검증 설명 |
-
-발표 문장과 기대 결과는 [3분 시연 시나리오](docs/demo_scenario.md)에 있습니다.
-
-단계별 결과와 검증 범위는 [구현 및 검증 기록](docs/implementation_log.md)에 있습니다.
-
-## 한계와 개선 방향
-
-- 데이터에는 월 판매량만 있습니다. 판매단가, 비용, 재고, 주문 기록이 연결되면 수익성이나 원인 가설을 추가로 검증할 수 있습니다.
-- IQR은 개별 이상값을 설명하기 쉽지만 구조적 성장과 계절 변화를 완전히 분리하지 못합니다. 실데이터 적용 시 계절성 조정과 계열별 탐지 기준을 비교할 수 있습니다.
-- 업로드 자료는 해당 Streamlit 세션에서 사용합니다. 여러 담당자가 쓰는 버전은 계정별 접근 제어와 공유 데이터 저장소가 필요합니다.
-- LLM 해석은 도구 결과를 근거로 사용합니다. 자연어 답변을 검토할 때 실행 결과에서 기간·필터·수치를 직접 대조할 수 있습니다.
