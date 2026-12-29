@@ -61,7 +61,7 @@ def render(data, scope, client, model, version: int) -> None:
             help="판매 분석으로 확인한 기간·국가·품목을 기준으로 공개 자료를 검색합니다. 판매 수치는 검색에 보내지 않습니다.",
             disabled=client is None,
         )
-        submitted = st.form_submit_button("질문 분석", type="primary", disabled=client is None)
+        submitted = st.form_submit_button("질문 하기", type="primary", disabled=client is None)
         if client is None:
             st.caption("자연어 분석을 사용하려면 AI 연결 설정이 필요합니다.")
     if submitted:

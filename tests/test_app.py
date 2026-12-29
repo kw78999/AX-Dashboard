@@ -75,7 +75,7 @@ render(data, scope, None, "", 0)
     assert app.text_area[0].proto.disabled
     assert not app.exception
     assert not app.selectbox
-    assert [button.label for button in app.button] == ["질문 분석"]
+    assert [button.label for button in app.button] == ["질문 하기"]
     assert all(heading.value != "빠른 분석" for heading in app.subheader)
 
 
@@ -101,7 +101,7 @@ render(data, scope, object(), "gpt-5.4-mini", 0)
     assert app.text_area[0].label == "판매 데이터에 대해 질문하세요. (GPT-5.4 mini Ver)"
     assert app.text_area[0].value == DEFAULT_QUESTION
     assert app.checkbox[0].value
-    next(button for button in app.button if button.label == "질문 분석").click().run()
+    next(button for button in app.button if button.label == "질문 하기").click().run()
     assert not app.exception
     assert ask.call_args.args[0] == DEFAULT_QUESTION
     assert ask.call_args.kwargs == {"web_search": True, "synthetic_data": True}
@@ -109,7 +109,7 @@ render(data, scope, object(), "gpt-5.4-mini", 0)
 
     app.text_area[0].set_value("2025년 미국 판매량만 집계해 줘.")
     app.checkbox[0].uncheck()
-    next(button for button in app.button if button.label == "질문 분석").click().run()
+    next(button for button in app.button if button.label == "질문 하기").click().run()
     assert not app.exception
     assert ask.call_args.args[0] == "2025년 미국 판매량만 집계해 줘."
     assert ask.call_args.kwargs["web_search"] is False
