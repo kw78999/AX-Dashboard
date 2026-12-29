@@ -6,6 +6,7 @@ from streamlit.testing.v1 import AppTest
 from src.agent import Answer
 from src.data_loader import DATA_DIR
 from src.web_research import WebResearch
+from views.ai_analyst import DEFAULT_QUESTION
 
 BASE = """
 from app import REFERENCE_SOURCE, demo_data
@@ -98,13 +99,21 @@ render(data, scope, object(), "gpt-5.4", 0)
 """,
         default_timeout=45,
     ).run()
-    assert not app.checkbox[0].value
-    app.text_area[0].set_value("미국 판매량과 WTI 추이를 비교해 줘.")
-    app.checkbox[0].check()
+    ask.assert_not_called()
+    assert app.text_area[0].value == DEFAULT_QUESTION
+    assert app.checkbox[0].value
     next(button for button in app.button if button.label == "질문 분석").click().run()
     assert not app.exception
+    assert ask.call_args.args[0] == DEFAULT_QUESTION
     assert ask.call_args.kwargs == {"web_search": True, "synthetic_data": True}
     assert any("EIA 자료 [1](<https://www.eia.gov/>)" in markdown.value for markdown in app.markdown)
+
+    app.text_area[0].set_value("2025년 미국 판매량만 집계해 줘.")
+    app.checkbox[0].uncheck()
+    next(button for button in app.button if button.label == "질문 분석").click().run()
+    assert not app.exception
+    assert ask.call_args.args[0] == "2025년 미국 판매량만 집계해 줘."
+    assert ask.call_args.kwargs["web_search"] is False
 
 
 @pytest.mark.parametrize("language, title", [("ko", "경영진 요약"), ("en", "Executive Summary")])

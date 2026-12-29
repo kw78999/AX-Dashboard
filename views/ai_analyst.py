@@ -4,6 +4,12 @@ import streamlit as st
 from src.agent import EXAMPLES, Answer, ask, run_example
 from views.dashboard import show_chart
 
+DEFAULT_QUESTION = (
+    "2025년 미국 시장의 판매량 데이터를 분석하여 유의미한 변동 추이 및 이상치를 식별하고, "
+    "특이 사항이 발견될 경우 해당 시점의 국제 유가, 기준금리, 주요 거시경제 지표 및 경제·산업 이슈를 "
+    "종합적으로 검토하여 판매량 변동의 잠재적 원인과 비즈니스 인사이트를 도출해 줘."
+)
+
 
 def _show_answer(answer: Answer) -> None:
     if answer.mode in {"API 오류", "입력 확인", "분석 결과 없음", "호출 한도"}:
@@ -41,12 +47,14 @@ def render(data, scope, client, model, version: int) -> None:
     with st.form("analyst_question", clear_on_submit=False):
         question = st.text_area(
             "판매 데이터에 대해 질문하세요",
+            value=DEFAULT_QUESTION,
+            height=155,
             max_chars=2000,
-            placeholder="인도의 윤활유 판매 성장률을 분석하고 그래프로 보여줘.",
             disabled=client is None,
         )
         web_search = st.checkbox(
             "외부 웹 검색 포함",
+            value=True,
             help="질문을 공개 자료 검색에 사용합니다. 검색 요청에는 판매 파일과 집계 결과가 포함되지 않습니다.",
             disabled=client is None,
         )
