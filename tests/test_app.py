@@ -63,7 +63,7 @@ render(data, REFERENCE_SOURCE, activate, reset)
     assert app.session_state["activated"] == (19, "invalid_sales.csv")
 
 
-def test_ai_analyst_runs_example_and_displays_audit():
+def test_ai_analyst_hides_quick_analysis():
     app = AppTest.from_string(
         BASE
         + """
@@ -72,13 +72,11 @@ render(data, scope, None, "", 0)
 """,
         default_timeout=45,
     ).run()
-    app.selectbox[0].select_index(4).run()
     assert app.text_area[0].proto.disabled
-    next(button for button in app.button if button.label == "분석 실행").click().run()
     assert not app.exception
-    assert len(app.get("plotly_chart")) == 1
-    assert any("calculate_growth_rate" in panel.label for panel in app.expander)
-    assert app.session_state["analyst_answer"][2].traces[0].scope.countries == ("India",)
+    assert not app.selectbox
+    assert [button.label for button in app.button] == ["질문 분석"]
+    assert all(heading.value != "빠른 분석" for heading in app.subheader)
 
 
 def test_ai_analyst_web_search_checkbox_and_citations(monkeypatch):
@@ -95,11 +93,12 @@ def test_ai_analyst_web_search_checkbox_and_citations(monkeypatch):
         BASE
         + """
 from views.ai_analyst import render
-render(data, scope, object(), "gpt-5.4", 0)
+render(data, scope, object(), "gpt-5.4-mini", 0)
 """,
         default_timeout=45,
     ).run()
     ask.assert_not_called()
+    assert app.text_area[0].label == "판매 데이터에 대해 질문하세요. (GPT-5.4 mini Ver)"
     assert app.text_area[0].value == DEFAULT_QUESTION
     assert app.checkbox[0].value
     next(button for button in app.button if button.label == "질문 분석").click().run()
@@ -133,6 +132,26 @@ render(engine, None, "", REFERENCE_SOURCE, 0)
     _, report, word = app.session_state["sales_report"]
     assert title in report.markdown()
     assert word.startswith(b"PK")
+
+
+def test_report_page_passes_opt_in_web_search_to_report(monkeypatch):
+    from src.report import Report
+
+    report = Report("판매 실적", (), [], "정형 분석")
+    generate = Mock(return_value=report)
+    monkeypatch.setattr("views.report_generator.generate_report", generate)
+    app = AppTest.from_string(
+        BASE
+        + '\nfrom views.report_generator import render\nrender(engine, object(), "gpt-5.4-mini", REFERENCE_SOURCE, 0)',
+        default_timeout=45,
+    ).run()
+    assert not app.checkbox[0].value
+    generate.assert_not_called()
+    app.checkbox[0].check().run()
+    app.button[0].click().run()
+    assert not app.exception
+    assert generate.call_args.kwargs["web_search"] is True
+    assert len(app.get("download_button")) == 2
 
 
 def test_architecture_page():

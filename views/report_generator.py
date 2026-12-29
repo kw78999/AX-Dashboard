@@ -14,16 +14,28 @@ def render(engine, client, model, source: str, version: int) -> None:
             format_func=lambda key: "한국어" if key == "ko" else "English",
         )
         ai_enabled = client is not None and st.toggle("AI 분석 포함", value=True)
+        web_search = st.checkbox(
+            "외부 웹 검색 포함",
+            help="선택한 기간과 시장의 유가, 정책금리, 경기 지표 및 산업 이슈를 검색해 출처와 함께 보고서에 넣습니다.",
+            disabled=client is None,
+        )
         if engine.data.empty:
             st.info("선택한 조건에 판매 기록이 없습니다. 보고서를 생성하려면 필터를 조정하세요.")
-        signature = (engine.scope, version, language, ai_enabled)
+        signature = (engine.scope, version, language, ai_enabled, web_search)
         if st.button("보고서 생성", type="primary", disabled=engine.data.empty):
             report_source = source
             if language == "en" and st.session_state.get("data_override") is None:
                 report_source = "Reference sales dataset"
             with st.spinner("판매 데이터를 집계하고 보고서를 작성하는 중입니다."):
                 report = generate_report(
-                    engine, language, report_source, client if ai_enabled else None, model
+                    engine,
+                    language,
+                    report_source,
+                    client,
+                    model,
+                    web_search=web_search,
+                    ai_enabled=ai_enabled,
+                    synthetic_data=st.session_state.get("data_override") is None,
                 )
                 st.session_state["sales_report"] = (signature, report, report.word())
     saved = st.session_state.get("sales_report")

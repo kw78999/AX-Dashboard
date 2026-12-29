@@ -14,6 +14,7 @@ from src.analytics import Analytics, Scope
 from src.llm_client import api_error_message, configured_client
 from src.report import HEADINGS, generate_report
 from src.tools import definitions, execute
+from src.web_research import WebResearch
 
 
 def reply(content=None, calls=None):
@@ -242,3 +243,50 @@ def test_report_api_output_and_fallback(demo, scope):
     fallback = generate_report(engine, "en", "Demo", client, "mock")
     assert fallback.api_error and fallback.mode == "Rules-based analysis"
     assert generate_report(Analytics(demo.head(0), scope), "en", "Demo").mode == "Rules-based analysis"
+
+
+def test_report_cites_public_context_in_markdown_and_word(demo, monkeypatch):
+    url = "https://www.eia.gov/petroleum/prices/"
+    search = Mock(return_value=WebResearch("WTI 월평균 자료 [1]", (url,)))
+    monkeypatch.setattr("src.report.search_public_context", search)
+    client = Mock()
+    client.chat.completions.create.return_value = reply(
+        '{"insight":"공개 시장 자료를 판매 변동의 배경으로 활용합니다.",'
+        '"follow_up":"별도로 주문과 선적 일정을 대조해 보세요."}'
+    )
+    scope = Scope("2022-01", "2026-12", years=(2025,), countries=("United States",))
+    engine = Analytics(demo, scope)
+    report = generate_report(
+        engine, "ko", "Reference", client, "gpt-5.4-mini", web_search=True, synthetic_data=True
+    )
+    assert not report.api_error and not report.web_notice
+    prompt = search.call_args.args[2]
+    assert "2025-01" in prompt and "2025-12" in prompt and "United States" in prompt
+    assert "2025-11" in prompt and "2022" not in prompt and "23880" not in prompt
+    synthesis = client.chat.completions.create.call_args.kwargs["messages"][-1]["content"]
+    assert json.loads(synthesis)["public_market_context"] == "WTI 월평균 자료 [1]"
+    assert json.loads(synthesis)["synthetic_sales"] is True
+    assert f"WTI 월평균 자료 [1](<{url}>)" in report.markdown()
+    document = Document(BytesIO(report.word()))
+    assert any("외부 경제·산업 동향" in paragraph.text for paragraph in document.paragraphs)
+    assert any(link.url == url for paragraph in document.paragraphs for link in paragraph.hyperlinks)
+
+
+def test_report_web_search_failure_keeps_sales_report(demo, scope, monkeypatch):
+    search = Mock(side_effect=OpenAIError("test"))
+    monkeypatch.setattr("src.report.search_public_context", search)
+    client = Mock()
+    report = generate_report(
+        Analytics(demo, scope),
+        "en",
+        "Reference",
+        client,
+        "gpt-5.4-mini",
+        web_search=True,
+        ai_enabled=False,
+    )
+    assert report.web_notice and report.web_research is None
+    markdown = report.markdown()
+    assert "Overall Sales Performance" in markdown
+    assert "The external web search could not be completed." in markdown
+    client.chat.completions.create.assert_not_called()

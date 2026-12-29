@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st
 
-from src.agent import EXAMPLES, Answer, ask, run_example
+from src.agent import Answer, ask
 from views.dashboard import show_chart
 
 DEFAULT_QUESTION = (
@@ -44,9 +44,13 @@ def _show_answer(answer: Answer) -> None:
 def render(data, scope, client, model, version: int) -> None:
     st.title("AI 영업 분석")
     st.caption(f"분석 범위 · {scope.describe()}")
+    model_name = {"gpt-5.4": "GPT-5.4", "gpt-5.4-mini": "GPT-5.4 mini"}.get(model, model)
+    question_label = "판매 데이터에 대해 질문하세요."
+    if client is not None and model_name:
+        question_label += f" ({model_name} Ver)"
     with st.form("analyst_question", clear_on_submit=False):
         question = st.text_area(
-            "판매 데이터에 대해 질문하세요",
+            question_label,
             value=DEFAULT_QUESTION,
             height=155,
             max_chars=2000,
@@ -74,15 +78,8 @@ def render(data, scope, client, model, version: int) -> None:
             )
         st.session_state["analyst_answer"] = (version, scope, answer)
 
-    with st.container(border=True):
-        st.subheader("빠른 분석")
-        example = st.selectbox(
-            "분석 항목", range(len(EXAMPLES)), format_func=lambda index: EXAMPLES[index]
-        )
-        if st.button("분석 실행", type="primary" if client is None else "secondary"):
-            st.session_state["analyst_answer"] = (version, scope, run_example(example, data, scope))
     saved = st.session_state.get("analyst_answer")
-    if saved and saved[:2] == (version, scope):
+    if saved and saved[:2] == (version, scope) and saved[2].mode != "빠른 분석":
         with st.container(border=True):
             st.subheader("분석 결과")
             _show_answer(saved[2])
